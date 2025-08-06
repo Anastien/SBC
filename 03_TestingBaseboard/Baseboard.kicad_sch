@@ -1,10 +1,192 @@
 (kicad_sch
-	(version 20231120)
+	(version 20241209)
 	(generator "eeschema")
-	(generator_version "7.99")
+	(generator_version "9.0")
 	(uuid "ee0fd9a0-54b6-4dce-a6d7-3cfbe08a9513")
 	(paper "A3")
 	(lib_symbols)
+	(text "24V PWR IN"
+		(exclude_from_sim no)
+		(at 74.93 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4b6f36b1-1277-4cd7-93bd-bcff0ce8e3ee")
+	)
+	(text "24V PWR IN"
+		(exclude_from_sim no)
+		(at 74.93 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "681dea1b-a727-4b5c-8e0b-a0034a3c6bef")
+	)
+	(text_box "GPIOS"
+		(exclude_from_sim no)
+		(at 175.26 129.54 0)
+		(size 20.32 10.16)
+		(margins 1.0795 1.0795 1.0795 1.0795)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0473dbf8-1e80-4f7e-9bf1-76b32eb7271a")
+	)
+	(text_box "SBC"
+		(exclude_from_sim no)
+		(at 93.98 124.46 0)
+		(size 76.2 60.96)
+		(margins 4.064 4.064 4.064 4.064)
+		(stroke
+			(width 0.508)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 255 194 1)
+		)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.016)
+				(bold yes)
+			)
+		)
+		(uuid "36156f77-f446-4c44-b087-b0ff474d1b4e")
+	)
+	(text_box "PCIE"
+		(exclude_from_sim no)
+		(at 175.26 144.78 0)
+		(size 20.32 10.16)
+		(margins 1.0795 1.0795 1.0795 1.0795)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "56b5055a-3fc7-469e-a505-2d142e1017d0")
+	)
+	(text_box "USB 3.0\nTYPE A"
+		(exclude_from_sim no)
+		(at 121.92 190.5 0)
+		(size 20.32 10.16)
+		(margins 1.0795 1.0795 1.0795 1.0795)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6497ea7e-4826-4fd2-9474-8a653d803711")
+	)
+	(text_box "ETHERNET"
+		(exclude_from_sim no)
+		(at 149.86 190.5 0)
+		(size 20.32 10.16)
+		(margins 1.0795 1.0795 1.0795 1.0795)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7e6f2b3d-4435-4e1e-a083-8e1d3c0300d5")
+	)
+	(text_box "HDMI 2.0\nTYPE-A"
+		(exclude_from_sim no)
+		(at 175.26 160.02 0)
+		(size 20.32 10.16)
+		(margins 1.0795 1.0795 1.0795 1.0795)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b6fbcaa0-2094-4388-a11d-7220abd9e2ad")
+	)
+	(text_box "USB 3.0 \nTYPE C"
+		(exclude_from_sim no)
+		(at 93.98 190.5 0)
+		(size 20.32 10.16)
+		(margins 1.0795 1.0795 1.0795 1.0795)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "da7fd3a4-50cc-400b-86a8-6b7cc6875449")
+	)
+	(text_box "MIPI\nDSI"
+		(exclude_from_sim no)
+		(at 175.26 175.26 0)
+		(size 20.32 10.16)
+		(margins 1.0795 1.0795 1.0795 1.0795)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "de2ca506-e5bb-4120-822c-5ef3fc56ec23")
+	)
 	(polyline
 		(pts
 			(xy 160.655 186.69) (xy 160.02 185.42)
@@ -399,183 +581,13 @@
 		)
 		(uuid "f2d31d93-f906-4fd6-8d5e-a09cee2a2511")
 	)
-	(text_box "GPIOS"
-		(exclude_from_sim no)
-		(at 175.26 129.54 0)
-		(size 20.32 10.16)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0473dbf8-1e80-4f7e-9bf1-76b32eb7271a")
-	)
-	(text_box "SBC"
-		(exclude_from_sim no)
-		(at 93.98 124.46 0)
-		(size 76.2 60.96)
-		(stroke
-			(width 0.508)
-			(type default)
-		)
-		(fill
-			(type color)
-			(color 255 255 194 1)
-		)
-		(effects
-			(font
-				(size 5.08 5.08)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "36156f77-f446-4c44-b087-b0ff474d1b4e")
-	)
-	(text_box "PCIE"
-		(exclude_from_sim no)
-		(at 175.26 144.78 0)
-		(size 20.32 10.16)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "56b5055a-3fc7-469e-a505-2d142e1017d0")
-	)
-	(text_box "USB 3.0\nTYPE A"
-		(exclude_from_sim no)
-		(at 121.92 190.5 0)
-		(size 20.32 10.16)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6497ea7e-4826-4fd2-9474-8a653d803711")
-	)
-	(text_box "ETHERNET"
-		(exclude_from_sim no)
-		(at 149.86 190.5 0)
-		(size 20.32 10.16)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7e6f2b3d-4435-4e1e-a083-8e1d3c0300d5")
-	)
-	(text_box "HDMI 2.0\nTYPE-A"
-		(exclude_from_sim no)
-		(at 175.26 160.02 0)
-		(size 20.32 10.16)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b6fbcaa0-2094-4388-a11d-7220abd9e2ad")
-	)
-	(text_box "USB 3.0 \nTYPE C"
-		(exclude_from_sim no)
-		(at 93.98 190.5 0)
-		(size 20.32 10.16)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "da7fd3a4-50cc-400b-86a8-6b7cc6875449")
-	)
-	(text_box "MIPI\nDSI"
-		(exclude_from_sim no)
-		(at 175.26 175.26 0)
-		(size 20.32 10.16)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "de2ca506-e5bb-4120-822c-5ef3fc56ec23")
-	)
-	(text "24V PWR IN"
-		(exclude_from_sim no)
-		(at 74.93 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "4b6f36b1-1277-4cd7-93bd-bcff0ce8e3ee")
-	)
-	(text "24V PWR IN"
-		(exclude_from_sim no)
-		(at 74.93 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "681dea1b-a727-4b5c-8e0b-a0034a3c6bef")
-	)
 	(sheet
 		(at 68.58 107.95)
 		(size 132.08 97.79)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(stroke
 			(width 0.508)
 			(type solid)
@@ -617,4 +629,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

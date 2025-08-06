@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20241004)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.99")
+	(generator_version "9.0")
 	(uuid "188b787d-3fd4-4eb2-a4a2-6f1b8cc152b5")
 	(paper "A3")
 	(title_block
@@ -1589,17 +1589,6 @@
 						(type none)
 					)
 				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
 				(polyline
 					(pts
 						(xy 2.54 1.778) (xy 7.62 1.778)
@@ -1610,6 +1599,17 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
 					)
 				)
 				(circle
@@ -9553,7 +9553,7 @@
 			(symbol "R_1_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -9565,7 +9565,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -9729,7 +9729,7 @@
 			(symbol "R_11_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -9741,7 +9741,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -9905,7 +9905,7 @@
 			(symbol "R_12_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -9917,7 +9917,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -10081,7 +10081,7 @@
 			(symbol "R_14_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -10093,7 +10093,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -10357,7 +10357,7 @@
 	)
 	(rectangle
 		(start 223.52 11.938)
-		(end 274.32 15.24)
+		(end 262.255 15.24)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10382,7 +10382,7 @@
 	)
 	(rectangle
 		(start 12.065 12.065)
-		(end 50.8 15.24)
+		(end 40.64 15.24)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10419,7 +10419,7 @@
 	)
 	(rectangle
 		(start 160.02 12.065)
-		(end 185.42 15.367)
+		(end 190.5 15.367)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10493,7 +10493,7 @@
 	)
 	(rectangle
 		(start 203.2 132.08)
-		(end 233.68 134.62)
+		(end 224.79 134.62)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10515,6 +10515,19 @@
 			(type none)
 		)
 		(uuid 789d47b6-aa0d-4bb2-b117-fd83624c33db)
+	)
+	(rectangle
+		(start 271.78 99.06)
+		(end 287.02 101.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 132 0 0 1)
+		)
+		(uuid 78a9591a-7dbd-4b9f-b7b1-bb5e227c8175)
 	)
 	(rectangle
 		(start 341.63 172.72)
@@ -10578,7 +10591,7 @@
 	)
 	(rectangle
 		(start 203.2 208.28)
-		(end 233.68 210.82)
+		(end 226.06 210.82)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10603,7 +10616,7 @@
 	)
 	(rectangle
 		(start 312.42 12.065)
-		(end 347.98 14.605)
+		(end 340.36 14.605)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10616,7 +10629,7 @@
 	)
 	(rectangle
 		(start 12.065 99.06)
-		(end 22.86 101.6)
+		(end 20.32 101.6)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10654,7 +10667,7 @@
 	)
 	(rectangle
 		(start 203.2 99.06)
-		(end 226.06 101.6)
+		(end 220.345 101.6)
 		(stroke
 			(width -0.0001)
 			(type default)
@@ -10809,11 +10822,11 @@
 	)
 	(text "PMIC"
 		(exclude_from_sim no)
-		(at 20.828 102.616 0)
+		(at 19.304 101.6 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -10844,13 +10857,13 @@
 		)
 		(uuid "05eb16bc-c9f8-4b6f-9628-20ef2e2f6528")
 	)
-	(text "3.3V SWITCH"
+	(text "3.3V DELAYED SWITCH"
 		(exclude_from_sim no)
-		(at 183.896 16.002 0)
+		(at 190.5 15.24 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -10962,11 +10975,11 @@
 	)
 	(text "SNVS 0.9V LDO"
 		(exclude_from_sim no)
-		(at 231.394 211.836 0)
+		(at 224.79 210.82 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -10985,6 +10998,16 @@
 			(justify left bottom)
 		)
 		(uuid "256f676e-aafd-4d85-b19b-7f59eafdc6a3")
+	)
+	(text "wrong pn size"
+		(exclude_from_sim no)
+		(at 187.96 50.8 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "2640cbfc-50e5-4f53-b7d9-aabca809bed2")
 	)
 	(text "*0.9V/0.25A"
 		(exclude_from_sim no)
@@ -11204,18 +11227,6 @@
 		)
 		(uuid "85136c78-ad53-4f5a-966f-bb13410aa9e4")
 	)
-	(text "REVIEWED"
-		(exclude_from_sim no)
-		(at 312.42 16.637 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "85c47ce4-7541-4d23-9a8e-fcd6af1c4016")
-	)
 	(text "*0.7A/3.3V"
 		(exclude_from_sim no)
 		(at 336.55 135.89 0)
@@ -11277,11 +11288,11 @@
 	)
 	(text "1V LDO ETH"
 		(exclude_from_sim no)
-		(at 224.536 102.616 0)
+		(at 219.71 101.6 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -11325,11 +11336,11 @@
 	)
 	(text "3.3V 10A VIN SMPS"
 		(exclude_from_sim no)
-		(at 12.446 14.478 0)
+		(at 12.446 13.97 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -11348,13 +11359,27 @@
 		)
 		(uuid "af0db32a-00ab-4b70-b1b7-07f1b806ea8c")
 	)
-	(text "0.9V/4A CORTEX A53 SMPS"
+	(text "PWR TREE"
 		(exclude_from_sim no)
-		(at 223.774 15.748 0)
+		(at 286.004 101.6 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b6aadd16-5715-418a-be28-c7454b303c50")
+	)
+	(text "0.9V/4A CORTEX A53 SMPS"
+		(exclude_from_sim no)
+		(at 223.774 14.986 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -11477,11 +11502,11 @@
 	)
 	(text "SNVS 0.9V LDO"
 		(exclude_from_sim no)
-		(at 231.394 135.636 0)
+		(at 224.028 134.62 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -11526,11 +11551,11 @@
 	)
 	(text "0.9V/4A SOC SMPS"
 		(exclude_from_sim no)
-		(at 312.674 14.224 0)
+		(at 312.674 13.462 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
+				(size 1.778 1.778)
+				(thickness 0.3556)
 				(bold yes)
 				(color 255 255 255 1)
 			)
@@ -11609,7 +11634,7 @@
 	)
 	(text_box "Actual Voltage = 1V."
 		(exclude_from_sim no)
-		(at 86.36 226.06 0)
+		(at 86.36 224.79 0)
 		(size 15.24 2.54)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -11632,7 +11657,7 @@
 	)
 	(text_box "Soft-Start Time = 1.1 ms.\nSwitching frequency = 400 kHz, set by R6.\nCurrent Limit = 7A."
 		(exclude_from_sim no)
-		(at 114.3 15.24 0)
+		(at 119.38 12.065 0)
 		(size 40.64 7.62)
 		(margins 0.762 0.762 0.762 0.762)
 		(stroke
@@ -11701,7 +11726,7 @@
 	)
 	(text_box "VDD_ARM = 0.81V~0.9V~1.05V\nI(VDD_AMM) = 4A"
 		(exclude_from_sim no)
-		(at 279.4 15.24 0)
+		(at 224.155 15.875 0)
 		(size 30.48 5.08)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -11744,6 +11769,49 @@
 			(justify left)
 		)
 		(uuid "b90e0627-fe8b-45f5-b4f3-acf6f5194fa5")
+	)
+	(text_box "INPUT:2V~25V"
+		(exclude_from_sim no)
+		(at 41.275 12.7 0)
+		(size 12.7 2.54)
+		(margins 0.762 0.762 0.762 0.762)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 194 194 194 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 194 0.24)
+		)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 132 132 132 1)
+			)
+			(justify left)
+		)
+		(uuid "ba01dbe8-2579-46be-9773-a80e1d6dcb76")
+	)
+	(text_box "why two power supply for 0.9 snvs?"
+		(exclude_from_sim no)
+		(at 215.9 264.16 0)
+		(size 31.75 8.255)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "cd0460da-5414-4dee-bc00-8da512530ab6")
 	)
 	(text_box "VDD_ARM = 0.81V~0.9V~0.99V\nI(VDD_AMM) = 1.9A"
 		(exclude_from_sim no)
@@ -14147,16 +14215,6 @@
 			(type default)
 		)
 		(uuid "3272a79d-ecd1-4ac2-955c-691c8810bcc1")
-	)
-	(wire
-		(pts
-			(xy 63.5 228.6) (xy 68.58 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32759819-7d19-4e2b-a424-97972e3992ed")
 	)
 	(wire
 		(pts
@@ -18499,6 +18557,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 228.6) (xy 63.5 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d33548f2-ae7d-4442-a5c6-71e54b990ee9")
+	)
+	(wire
+		(pts
 			(xy 114.3 77.47) (xy 127 77.47)
 		)
 		(stroke
@@ -19800,7 +19868,6 @@
 	)
 	(label "P_MODE"
 		(at 279.4 73.66 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19811,7 +19878,6 @@
 	)
 	(label "SOC_EN"
 		(at 347.98 93.98 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19822,7 +19888,6 @@
 	)
 	(label "P_MODE"
 		(at 320.04 40.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19833,7 +19898,6 @@
 	)
 	(label "P_MODE"
 		(at 231.14 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19844,7 +19908,6 @@
 	)
 	(label "PG_VIN"
 		(at 205.74 228.6 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19855,7 +19918,6 @@
 	)
 	(label "BATT"
 		(at 40.64 246.38 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19866,7 +19928,6 @@
 	)
 	(label "SIC4020A_VDD"
 		(at 71.12 20.32 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19877,7 +19938,6 @@
 	)
 	(label "PG_VIN"
 		(at 81.28 30.48 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19888,7 +19948,6 @@
 	)
 	(label "SIC4020A_VDD"
 		(at 127 77.47 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19899,7 +19958,6 @@
 	)
 	(label "PMIC_ON"
 		(at 149.86 119.38 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19910,7 +19968,6 @@
 	)
 	(label "PMIC_ON"
 		(at 345.44 53.34 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19921,7 +19978,6 @@
 	)
 	(label "SOC_EN"
 		(at 337.82 71.12 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19932,7 +19988,6 @@
 	)
 	(label "PMIC_ON"
 		(at 256.54 55.88 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19943,7 +19998,6 @@
 	)
 	(label "MNRST"
 		(at 337.82 66.04 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19954,7 +20008,6 @@
 	)
 	(label "MNRST"
 		(at 317.5 93.98 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19965,7 +20018,6 @@
 	)
 	(label "SIC4020A_VDD"
 		(at 20.32 48.26 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19976,7 +20028,6 @@
 	)
 	(label "BATT"
 		(at 38.1 231.14 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19987,7 +20038,6 @@
 	)
 	(label "MNRST"
 		(at 403.86 83.82 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -20829,7 +20879,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100k"
 			(at 219.71 222.25 90)
 			(effects
 				(font
@@ -20932,7 +20982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:IHLP-4040"
+		(property "Footprint" "SBC:IHLP-4040"
 			(at 87.63 43.18 0)
 			(effects
 				(font
@@ -21815,7 +21865,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-071ML"
+		(property "MPN" "ERJ-2RKF1004X"
 			(at 374.65 96.52 0)
 			(effects
 				(font
@@ -22465,7 +22515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 158.115 0)
 			(effects
 				(font
@@ -23285,7 +23335,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:L_0806"
+		(property "Footprint" "SBC:L_0806"
 			(at 252.73 144.78 0)
 			(effects
 				(font
@@ -23418,7 +23468,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 165.735 0)
 			(effects
 				(font
@@ -24908,7 +24958,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DFE252012F-R47M=P2 "
+		(property "Description" "DFE252012F-R47M=P2"
 			(at 354.33 30.48 0)
 			(effects
 				(font
@@ -25622,7 +25672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:VSSOP-8_3.0x3.0mm_P0.65mm"
+		(property "Footprint" "SBC:VSSOP-8_3.0x3.0mm_P0.65mm"
 			(at 243.84 139.7 0)
 			(effects
 				(font
@@ -25848,7 +25898,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 150.495 0)
 			(effects
 				(font
@@ -26184,7 +26234,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 328.93 60.96 0)
 			(effects
 				(font
@@ -26826,7 +26876,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-07100RL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at 53.34 29.21 0)
 			(effects
 				(font
@@ -27156,7 +27206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 113.665 135.255 0)
 			(effects
 				(font
@@ -27749,7 +27799,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 156.845 125.095 0)
 			(effects
 				(font
@@ -28225,7 +28275,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 28.575 253.365 0)
 			(effects
 				(font
@@ -28350,7 +28400,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 195.58 59.69 0)
 			(effects
 				(font
@@ -28483,7 +28533,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:74404024010"
+		(property "Footprint" "SBC:74404024010"
 			(at 72.39 124.46 0)
 			(effects
 				(font
@@ -28562,7 +28612,7 @@
 	)
 	(symbol
 		(lib_id "DQSBC:VDD_SNVS_0V9")
-		(at 68.58 228.6 270)
+		(at 73.66 228.6 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -28570,7 +28620,7 @@
 		(dnp no)
 		(uuid "5ae646b2-ec28-4de4-bb12-6231118362b2")
 		(property "Reference" "#PWR019"
-			(at 67.31 228.6 0)
+			(at 72.39 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28579,7 +28629,7 @@
 			)
 		)
 		(property "Value" "VDD_SNVS_0V9"
-			(at 78.232 228.6 90)
+			(at 83.312 228.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28587,7 +28637,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 228.6 0)
+			(at 73.66 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28596,7 +28646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 228.6 0)
+			(at 73.66 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28605,7 +28655,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68.58 228.6 0)
+			(at 73.66 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28614,7 +28664,7 @@
 			)
 		)
 		(property "Field-1" ""
-			(at 68.58 228.6 0)
+			(at 73.66 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28623,7 +28673,7 @@
 			)
 		)
 		(property "Quantity" ""
-			(at 68.58 228.6 0)
+			(at 73.66 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28668,7 +28718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:74404024010"
+		(property "Footprint" "SBC:74404024010"
 			(at 72.39 139.7 0)
 			(effects
 				(font
@@ -28801,7 +28851,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 135.255 0)
 			(effects
 				(font
@@ -29109,7 +29159,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 224.155 0)
 			(effects
 				(font
@@ -30054,7 +30104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 208.915 0)
 			(effects
 				(font
@@ -30179,7 +30229,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-070RL"
+		(property "MPN" "ERJ-2GE0R00X"
 			(at 143.51 162.56 0)
 			(effects
 				(font
@@ -30408,7 +30458,7 @@
 		(dnp no)
 		(uuid "65811f71-23b9-4b4d-a807-bf9c780aee35")
 		(property "Reference" "SH2"
-			(at 393.7 29.21 0)
+			(at 398.78 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30416,7 +30466,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 396.24 30.48 0)
+			(at 398.78 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30986,7 +31036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:MP2147GD-Z"
+		(property "Footprint" "SBC:MP2147GD-Z"
 			(at 241.3 30.48 0)
 			(effects
 				(font
@@ -31426,7 +31476,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:74404024010"
+		(property "Footprint" "SBC:74404024010"
 			(at 72.39 162.56 0)
 			(effects
 				(font
@@ -31559,7 +31609,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 113.665 127.635 0)
 			(effects
 				(font
@@ -31638,7 +31688,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DQSBC:POWERPAK_1212_8_S"
+		(property "Footprint" "SBC:POWERPAK_1212_8_S"
 			(at 198.12 40.64 0)
 			(effects
 				(font
@@ -31656,7 +31706,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "SQS405CENW-T1_GE3"
 			(at 195.58 45.72 0)
 			(effects
 				(font
@@ -31683,7 +31733,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "SI7309DN-T1-E3"
+		(property "MPN" "SQS405CENW-T1_GE3"
 			(at 195.58 45.72 0)
 			(effects
 				(font
@@ -32141,7 +32191,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 113.665 142.875 0)
 			(effects
 				(font
@@ -32966,7 +33016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:74404024010"
+		(property "Footprint" "SBC:74404024010"
 			(at 72.39 154.94 0)
 			(effects
 				(font
@@ -33315,7 +33365,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 58.42 29.21 0)
 			(effects
 				(font
@@ -34584,7 +34634,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 201.295 0)
 			(effects
 				(font
@@ -34828,7 +34878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:MP2147GD-Z"
+		(property "Footprint" "SBC:MP2147GD-Z"
 			(at 330.2 27.94 0)
 			(effects
 				(font
@@ -35147,7 +35197,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 120.015 0)
 			(effects
 				(font
@@ -35339,7 +35389,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 192.405 189.865 0)
 			(effects
 				(font
@@ -36219,7 +36269,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 328.93 66.04 0)
 			(effects
 				(font
@@ -36386,7 +36436,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:74404024010"
+		(property "Footprint" "SBC:74404024010"
 			(at 72.39 182.88 0)
 			(effects
 				(font
@@ -36537,7 +36587,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 260.35 81.28 0)
 			(effects
 				(font
@@ -36617,7 +36667,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 231.775 0)
 			(effects
 				(font
@@ -36809,7 +36859,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 216.535 0)
 			(effects
 				(font
@@ -36934,7 +36984,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 185.42 64.77 0)
 			(effects
 				(font
@@ -37098,7 +37148,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 127.635 0)
 			(effects
 				(font
@@ -37145,6 +37195,104 @@
 			(project "SBC"
 				(path "/8aaed6d1-6388-4dfb-8015-aa095e997bfa/bd4d4a4a-feba-4969-9481-b8d6f4eb80d3"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "awg1000:R_14")
+		(lib_id "awg1000:R")
+		(at 69.85 228.6 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "ab3eef75-5dd4-4d14-8e3f-1cebc15e7b1b")
+		(property "Reference" "R42"
+			(at 67.945 227.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "50"
+			(at 72.39 227.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 69.596 227.584 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quantity" ""
+			(at 69.85 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 69.85 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0402FR-074K32L"
+			(at 69.85 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e07a81f3-0be8-4426-b19c-fc8fbbb445c4")
+		)
+		(pin "2"
+			(uuid "51a676d9-ff4a-4486-b32a-3551baa82b30")
+		)
+		(instances
+			(project "SBC"
+				(path "/8aaed6d1-6388-4dfb-8015-aa095e997bfa/bd4d4a4a-feba-4969-9481-b8d6f4eb80d3"
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -39607,7 +39755,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 72.39 25.4 0)
 			(effects
 				(font
@@ -39687,7 +39835,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 173.355 0)
 			(effects
 				(font
@@ -40545,7 +40693,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DQSBC:PowerPAK_MLP55-32L"
+		(property "Footprint" "SBC:PowerPAK_MLP55-32L"
 			(at 43.18 38.1 0)
 			(effects
 				(font
@@ -41081,7 +41229,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 113.03 152.4 0)
 			(effects
 				(font
@@ -41972,7 +42120,7 @@
 		(dnp no)
 		(uuid "d2465576-3267-4214-92b7-adc558243c7f")
 		(property "Reference" "U1"
-			(at 41.021 198.374 0)
+			(at 42.418 198.374 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42240,7 +42388,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100k"
 			(at 145.542 118.618 90)
 			(effects
 				(font
@@ -42361,7 +42509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DFE252012F-R47M=P2 "
+		(property "Description" "DFE252012F-R47M=P2"
 			(at 265.43 33.02 0)
 			(effects
 				(font
@@ -43067,7 +43215,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 142.875 0)
 			(effects
 				(font
@@ -43293,7 +43441,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 28.575 243.205 0)
 			(effects
 				(font
@@ -43782,7 +43930,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 188.595 0)
 			(effects
 				(font
@@ -44470,7 +44618,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-070RL"
+		(property "MPN" "ERJ-2GE0R00X"
 			(at 217.17 228.6 0)
 			(effects
 				(font
@@ -44567,7 +44715,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 156.21 119.38 0)
 			(effects
 				(font
@@ -45066,7 +45214,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CR0402-FX-1002GLF"
+		(property "MPN" "RC0402JR-0710KL"
 			(at 237.49 55.88 0)
 			(effects
 				(font
@@ -45229,7 +45377,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "6.3V"
 			(at 29.845 180.975 0)
 			(effects
 				(font
