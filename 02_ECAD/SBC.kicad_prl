@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 8,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [
@@ -71,8 +71,8 @@
       "PCIE2_TXN",
       "PCIE2_TXP"
     ],
-    "high_contrast_mode": 1,
-    "net_color_mode": 2,
+    "high_contrast_mode": 0,
+    "net_color_mode": 0,
     "opacity": {
       "images": 0.6,
       "pads": 1.0,
@@ -83,10 +83,10 @@
     },
     "selection_filter": {
       "dimensions": true,
-      "footprints": true,
+      "footprints": false,
       "graphics": true,
       "keepouts": true,
-      "lockedItems": false,
+      "lockedItems": true,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -114,7 +114,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_00000080_a0001405",
+    "visible_layers": "00000000_00000000_00000080_c0004020",
     "zone_display_mode": 0
   },
   "git": {
@@ -132,17 +132,17 @@
       false,
       true,
       false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
       true,
       true,
       true,
       true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
+      false,
       true,
       true
     ],
@@ -165,30 +165,31 @@
       15
     ],
     "col_widths": [
-      382,
-      226,
-      1271,
-      32,
-      46,
+      288,
+      283,
+      151,
+      112,
+      114,
+      166,
+      147,
+      985,
+      607,
       975,
-      861,
-      788,
-      46,
-      780,
-      734,
-      687,
-      641,
-      594,
-      548,
-      593
+      918,
+      860,
+      801,
+      743,
+      685,
+      741
     ],
     "custom_group_rules": [],
     "expanded_rows": [
-      "RGMII_RX, S_50 and Default"
+      "BYTE3, S_45 and Default",
+      "S_45 and Default"
     ],
     "filter_by_net_name": true,
     "filter_by_netclass": true,
-    "filter_text": "rgmii_rx",
+    "filter_text": "S_45",
     "group_by_constraint": false,
     "group_by_netclass": true,
     "show_unconnected_nets": false,

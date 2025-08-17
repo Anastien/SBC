@@ -1,0 +1,175 @@
+(version 1)
+
+# Diff pairs Routing Rules
+#  D85
+
+(rule "D85 T "
+	(constraint diff_pair_gap (opt 0.13mm))
+	(constraint track_width	  (opt 0.15mm))
+
+	(condition "A.hasNetclass('D_85')&& A.existsOnLayer('T')")
+)
+
+(rule "D85 IN2 "
+	(constraint diff_pair_gap (opt 0.13mm))
+	(constraint track_width	  (opt 0.12mm))
+
+	(condition "A.hasNetclass('D_85')&& A.existsOnLayer('IN2')")
+)
+
+(rule "D85 IN4 "
+	(constraint diff_pair_gap (opt 0.13mm))
+	(constraint track_width	  (opt 0.12mm))
+
+	(condition "A.hasNetclass('D_85')&& A.existsOnLayer('IN4')")
+)
+
+
+#  D90
+
+(rule "D90 T "
+	(constraint diff_pair_gap (opt 0.12mm))
+	(constraint track_width	  (opt 0.13mm))
+
+	(condition "A.hasNetclass('D_90')&& A.existsOnLayer('T')")
+)
+
+
+
+(rule "D90 IN2 "
+	(constraint diff_pair_gap (opt 0.16mm))
+	(constraint track_width	  (opt 0.12mm))
+
+	(condition "A.hasNetclass('D_90')&& A.existsOnLayer('IN2')")
+)
+
+(rule "D90 B "
+	(constraint diff_pair_gap (opt 0.12mm))
+	(constraint track_width	  (opt 0.13mm))
+
+	(condition "A.hasNetclass('D_90')&& A.existsOnLayer('B')")
+)
+
+
+# D100
+
+(rule "D100 T"
+	(constraint diff_pair_gap (opt 0.2mm)  )
+	(constraint track_width (opt 0.13mm)  )
+	(condition "A.hasNetclass('D_100') && A.existsOnLayer('T')")
+)
+
+(rule "D100 IN2 "
+	(constraint diff_pair_gap (opt 0.21mm))
+	(constraint track_width	  (opt 0.11mm))
+
+	(condition "A.hasNetclass('D_100')&& A.existsOnLayer('IN2')")
+)
+
+(rule "D100 B"
+	(constraint diff_pair_gap (opt 0.2mm)  )
+	(constraint track_width (opt 0.13mm)  )
+	(condition "A.hasNetclass('D_100') && A.existsOnLayer('B')")
+)
+
+
+# Single Ended Routing Rules
+#S_50
+#Layer T
+(rule "T S50"
+	(constraint track_width (opt 0.18mm)  )
+	(condition "A.hasNetclass('S_50') && A.existsOnLayer('T')")
+)
+#Layer IN2
+(rule "IN2 S50"
+	(constraint track_width (opt 0.1mm)  )
+	(condition "A.hasNetclass('S_50') && A.existsOnLayer('IN2')")
+)
+
+#Layer IN4
+(rule "IN4 S50"
+	(constraint track_width (opt 0.11mm)  )
+	(condition "A.hasNetclass('S_50') && A.existsOnLayer('IN4')")
+)
+
+
+#SKEW RULES
+#HDMI
+(rule "HDMI SKEW"
+
+	(constraint length (min 13.85mm)(opt 13.9mm)(max 13.95mm))
+	(condition "A.hasNetclass('HDMI_HS') && A.existsOnLayer('T')")
+)
+
+#RGMII
+(rule "RGMII_TX SKEW"
+	(constraint length (max 53.5mm)(opt 53.45mm)(min 53.4mm))
+	(condition "A.hasNetclass('RGMII_TX')")
+)
+(rule "RGMII_RX SKEW"
+	(condition "A.hasNetclass('RGMII_RX')")
+	(constraint length (max 41.5mm)(opt 41.45mm)(min 41.4mm))
+
+)
+#NAND
+(rule "NAND SKEW"
+	(condition "A.hasNetclass('SD1')")
+	(constraint length (max 28.8mm)(opt 28.78mm)(min 28.7mm))
+)
+#SD2
+(rule "SD2 SKEW"
+	(condition "A.hasNetclass('SD2')")
+	(constraint length (max 56.6mm)(opt 56.5mm)(min 56.4mm))
+)
+
+#RAM RULES
+#USING 175 PS FOR CLOCK MAX LENGTH, USING 57 PS/CM FOR PROPAGATION SPEED ON T LAYER, LMAX = 30 MM, REF :i.MX 8MDQLQ Hardware Developer's Guide, Rev. 4, 04/2021.
+(rule "RAM CLOCK A MAX LENGTH"
+	(constraint length (max 30mm)  )
+	(condition "A.hasNetclass('DRAM_CKA') || A.hasNetclass('DRAM_CKB') " )
+)
+
+
+# ACC GROUP SHOULD BE +/- 25PS TO CLK, 25PS-> 3MM (INTERNAL LAYER).
+
+
+(rule "ACC A&B LENGTH"
+	(constraint length (max 28.9mm) (opt 28.85mm) (min 28.8mm)  )
+	(condition "A.hasNetclass('ACC_A') || A.hasNetclass('ACC_B') ")
+)
+
+
+
+(rule "clka&B LENGTH"
+	(constraint length (max  24.42mm) (opt 24.4mm)(min 24.37mm)  )
+	(condition "A.hasNetclass('DRAM_CKA') || A.hasNetclass('DRAM_CKB')")
+)
+
+(rule "BYTE_x LENGTH"
+	(constraint length (max 28.9mm) (opt 28.85mm) (min 28.8mm)  )
+	(condition "A.hasNetclass('BYTE0') || A.hasNetclass('BYTE1') || A.hasNetclass('BYTE2') ||A.hasNetclass('BYTE3')")
+)
+
+
+
+
+(rule "D90 SKEW"
+	(condition "A.hasNetclass('D_90')")
+	(constraint skew (max 0.11mm)(opt 0mm) (within_diff_pairs))
+)
+
+(rule "D100 SKEW"
+	(condition "A.hasNetclass('D_100')")
+	(constraint skew (max 0.11mm)(opt 0mm) (within_diff_pairs))
+)
+
+(rule "D85 SKEW"
+	(condition "A.hasNetclass('D_85')")
+	(constraint skew (max 0.11mm)(opt 0mm) (within_diff_pairs)  )
+)
+
+
+(rule "DSI SKEW"
+	(condition "A.hasNetclass('DSI')")
+	(constraint length (max 32.3mm)(opt 32.25mm)(min 32.2mm))
+)

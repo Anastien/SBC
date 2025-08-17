@@ -9715,7 +9715,7 @@
 	)
 	(text "4"
 		(exclude_from_sim no)
-		(at 116.205 84.455 0)
+		(at 118.11 84.455 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9726,7 +9726,7 @@
 	)
 	(text "2"
 		(exclude_from_sim no)
-		(at 29.21 102.235 0)
+		(at 31.115 102.235 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9747,7 +9747,7 @@
 	)
 	(text "2"
 		(exclude_from_sim no)
-		(at 32.385 48.895 0)
+		(at 30.48 49.53 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9769,7 +9769,7 @@
 	)
 	(text "3"
 		(exclude_from_sim no)
-		(at 117.475 147.955 0)
+		(at 118.11 147.955 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9794,7 +9794,7 @@
 	)
 	(text "1"
 		(exclude_from_sim no)
-		(at 29.845 69.215 0)
+		(at 31.115 69.215 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9839,7 +9839,7 @@
 	)
 	(text "3"
 		(exclude_from_sim no)
-		(at 117.475 183.515 0)
+		(at 118.11 184.15 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9850,7 +9850,7 @@
 	)
 	(text "4"
 		(exclude_from_sim no)
-		(at 116.205 120.015 0)
+		(at 118.11 120.015 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9872,7 +9872,7 @@
 	)
 	(text "3"
 		(exclude_from_sim no)
-		(at 117.475 112.395 0)
+		(at 118.11 112.395 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9883,7 +9883,7 @@
 	)
 	(text "3"
 		(exclude_from_sim no)
-		(at 118.11 76.835 0)
+		(at 118.11 77.47 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9894,7 +9894,7 @@
 	)
 	(text "4"
 		(exclude_from_sim no)
-		(at 116.205 155.575 0)
+		(at 118.11 155.575 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9946,7 +9946,7 @@
 	)
 	(text "4"
 		(exclude_from_sim no)
-		(at 114.935 48.895 0)
+		(at 118.11 48.895 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -9957,7 +9957,7 @@
 	)
 	(text "2"
 		(exclude_from_sim no)
-		(at 29.845 76.835 0)
+		(at 31.115 76.835 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -10045,7 +10045,7 @@
 	(text_box "2\npropagation delay CK+/- 50ps.\ngroupskew = 2ps."
 		(exclude_from_sim no)
 		(at 13.335 48.26 0)
-		(size 17.145 7.874)
+		(size 15.875 7.874)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -10066,7 +10066,7 @@
 	)
 	(text_box "4\npropagation delay CK+/- 50ps."
 		(exclude_from_sim no)
-		(at 124.46 45.72 0)
+		(at 119.38 46.99 0)
 		(size 17.145 7.874)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -10257,7 +10257,7 @@
 	)
 	(text_box "3\npropagation delay CK+/- 75ps.\ndfpairskew = 1ps."
 		(exclude_from_sim no)
-		(at 120.015 74.295 0)
+		(at 119.38 74.93 0)
 		(size 17.145 7.874)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -11503,7 +11503,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 101.6) (xy 50.8 101.6)
+			(xy 48.26 101.6) (xy 50.8 101.6)
 		)
 		(stroke
 			(width 0)
@@ -11921,7 +11921,7 @@
 		(stroke
 			(width 0)
 			(type solid)
-			(color 0 255 0 1)
+			(color 0 255 0 0.7)
 		)
 		(uuid "15a9fe39-9acc-43ac-966a-39fa1b05ce3a")
 	)
@@ -12007,7 +12007,7 @@
 	)
 	(polyline
 		(pts
-			(xy 30.48 76.2) (xy 30.48 88.9)
+			(xy 31.75 76.2) (xy 31.75 88.9)
 		)
 		(stroke
 			(width 0)
@@ -12053,7 +12053,7 @@
 		(stroke
 			(width 0)
 			(type solid)
-			(color 0 255 0 1)
+			(color 0 255 0 0.7)
 		)
 		(uuid "1ecb6c33-f703-4bec-8446-fb699cc8ff2d")
 	)
@@ -12099,7 +12099,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 124.46) (xy 50.8 124.46)
+			(xy 48.26 124.46) (xy 50.8 124.46)
 		)
 		(stroke
 			(width 0)
@@ -12399,7 +12399,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 76.2) (xy 50.8 76.2)
+			(xy 48.26 76.2) (xy 50.8 76.2)
 		)
 		(stroke
 			(width 0)
@@ -12459,7 +12459,7 @@
 	)
 	(polyline
 		(pts
-			(xy 115.57 83.82) (xy 115.57 106.68)
+			(xy 117.475 83.82) (xy 117.475 106.68)
 		)
 		(stroke
 			(width 0)
@@ -12540,7 +12540,7 @@
 	)
 	(polyline
 		(pts
-			(xy 33.02 48.26) (xy 33.02 60.96)
+			(xy 31.75 48.26) (xy 31.75 60.96)
 		)
 		(stroke
 			(width 0)
@@ -12791,7 +12791,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 111.76) (xy 50.8 111.76)
+			(xy 48.26 111.76) (xy 50.8 111.76)
 		)
 		(stroke
 			(width 0)
@@ -13071,7 +13071,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 114.3) (xy 50.8 114.3)
+			(xy 48.26 114.3) (xy 50.8 114.3)
 		)
 		(stroke
 			(width 0)
@@ -13156,7 +13156,7 @@
 		(stroke
 			(width 0)
 			(type solid)
-			(color 0 255 0 1)
+			(color 0 255 0 0.7)
 		)
 		(uuid "4f0357ed-77f6-4f32-8d7a-9357829ea6e3")
 	)
@@ -13532,7 +13532,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 121.92) (xy 50.8 121.92)
+			(xy 48.26 121.92) (xy 50.8 121.92)
 		)
 		(stroke
 			(width 0)
@@ -13583,7 +13583,7 @@
 	)
 	(polyline
 		(pts
-			(xy 29.845 101.6) (xy 29.845 142.24)
+			(xy 31.75 101.6) (xy 31.75 142.24)
 		)
 		(stroke
 			(width 0)
@@ -13614,7 +13614,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 88.9) (xy 50.8 88.9)
+			(xy 48.26 88.9) (xy 50.8 88.9)
 		)
 		(stroke
 			(width 0)
@@ -13654,7 +13654,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 81.28) (xy 50.8 81.28)
+			(xy 48.26 81.28) (xy 50.8 81.28)
 		)
 		(stroke
 			(width 0)
@@ -13724,7 +13724,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 139.7) (xy 50.8 139.7)
+			(xy 48.26 139.7) (xy 50.8 139.7)
 		)
 		(stroke
 			(width 0)
@@ -13785,7 +13785,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 142.24) (xy 50.8 142.24)
+			(xy 48.26 142.24) (xy 50.8 142.24)
 		)
 		(stroke
 			(width 0)
@@ -14076,7 +14076,7 @@
 	)
 	(polyline
 		(pts
-			(xy 115.57 154.94) (xy 115.57 177.8)
+			(xy 117.475 154.94) (xy 117.475 177.8)
 		)
 		(stroke
 			(width 0)
@@ -14157,7 +14157,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 129.54) (xy 50.8 129.54)
+			(xy 48.26 129.54) (xy 50.8 129.54)
 		)
 		(stroke
 			(width 0)
@@ -14337,7 +14337,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 132.08) (xy 50.8 132.08)
+			(xy 48.26 132.08) (xy 50.8 132.08)
 		)
 		(stroke
 			(width 0)
@@ -14528,7 +14528,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 83.82) (xy 50.8 83.82)
+			(xy 48.26 83.82) (xy 50.8 83.82)
 		)
 		(stroke
 			(width 0)
@@ -14578,7 +14578,7 @@
 	)
 	(polyline
 		(pts
-			(xy 116.84 111.76) (xy 116.84 114.3)
+			(xy 117.475 111.76) (xy 117.475 114.3)
 		)
 		(stroke
 			(width 0)
@@ -14729,7 +14729,7 @@
 	)
 	(polyline
 		(pts
-			(xy 115.57 119.38) (xy 115.57 142.24)
+			(xy 117.475 119.38) (xy 117.475 142.24)
 		)
 		(stroke
 			(width 0)
@@ -14981,7 +14981,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 134.62) (xy 50.8 134.62)
+			(xy 48.26 134.62) (xy 50.8 134.62)
 		)
 		(stroke
 			(width 0)
@@ -15303,7 +15303,7 @@
 	)
 	(polyline
 		(pts
-			(xy 114.3 48.26) (xy 114.3 71.12)
+			(xy 117.475 48.26) (xy 117.475 71.12)
 		)
 		(stroke
 			(width 0)
@@ -15564,7 +15564,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 78.74) (xy 50.8 78.74)
+			(xy 48.26 78.74) (xy 50.8 78.74)
 		)
 		(stroke
 			(width 0)
@@ -16104,7 +16104,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 71.12) (xy 50.8 71.12)
+			(xy 48.26 71.12) (xy 50.8 71.12)
 		)
 		(stroke
 			(width 0)
@@ -16154,7 +16154,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 86.36) (xy 50.8 86.36)
+			(xy 48.26 86.36) (xy 50.8 86.36)
 		)
 		(stroke
 			(width 0)
@@ -16164,7 +16164,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 137.16) (xy 50.8 137.16)
+			(xy 48.26 137.16) (xy 50.8 137.16)
 		)
 		(stroke
 			(width 0)
@@ -16345,7 +16345,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 104.14) (xy 50.8 104.14)
+			(xy 48.26 104.14) (xy 50.8 104.14)
 		)
 		(stroke
 			(width 0)
@@ -16436,7 +16436,7 @@
 	)
 	(polyline
 		(pts
-			(xy 116.84 182.88) (xy 116.84 185.42)
+			(xy 117.475 182.88) (xy 117.475 185.42)
 		)
 		(stroke
 			(width 0)
@@ -16507,7 +16507,7 @@
 	)
 	(polyline
 		(pts
-			(xy 116.84 147.32) (xy 116.84 149.86)
+			(xy 117.475 147.32) (xy 117.475 149.86)
 		)
 		(stroke
 			(width 0)
@@ -16628,7 +16628,7 @@
 	)
 	(polyline
 		(pts
-			(xy 30.48 68.58) (xy 30.48 71.12)
+			(xy 31.75 68.58) (xy 31.75 71.12)
 		)
 		(stroke
 			(width 0)
@@ -16700,7 +16700,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 68.58) (xy 50.8 68.58)
+			(xy 48.26 68.58) (xy 50.8 68.58)
 		)
 		(stroke
 			(width 0)
@@ -16884,7 +16884,7 @@
 	)
 	(global_label "DRAM_CA1_A"
 		(shape output)
-		(at 45.72 78.74 180)
+		(at 48.26 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16894,7 +16894,7 @@
 		)
 		(uuid "0a1e5053-e967-4d12-baa0-f1d3da0b493f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 78.74 0)
+			(at 37.6926 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16925,7 +16925,7 @@
 	)
 	(global_label "DRAM_nCS0_B"
 		(shape output)
-		(at 45.72 101.6 180)
+		(at 48.26 101.6 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16935,7 +16935,7 @@
 		)
 		(uuid "0c073698-9c88-45f3-8d7c-d8a53f3f80b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 34.3133 101.6 0)
+			(at 36.8533 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16967,7 +16967,7 @@
 	)
 	(global_label "DRAM_CA4_A"
 		(shape output)
-		(at 45.72 86.36 180)
+		(at 48.26 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16977,7 +16977,7 @@
 		)
 		(uuid "0de31762-ee02-4b9e-83f4-5e03a53f3ef1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 86.36 0)
+			(at 37.6926 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17156,7 +17156,7 @@
 	)
 	(global_label "DRAM_CKA_P"
 		(shape input)
-		(at 45.72 68.58 180)
+		(at 48.26 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17166,7 +17166,7 @@
 		)
 		(uuid "2ff6d395-16ba-4b44-8bbf-4b1d72f23772")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 68.58 0)
+			(at 37.6926 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17198,7 +17198,7 @@
 	)
 	(global_label "DRAM_CKA_N"
 		(shape input)
-		(at 45.72 71.12 180)
+		(at 48.26 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17208,7 +17208,7 @@
 		)
 		(uuid "3443bc07-2d96-4c05-bc02-ae8f6fc97115")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 71.12 0)
+			(at 37.6926 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17345,7 +17345,7 @@
 	)
 	(global_label "DRAM_CA0_A"
 		(shape output)
-		(at 45.72 76.2 180)
+		(at 48.26 76.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17355,7 +17355,7 @@
 		)
 		(uuid "483171bf-97df-4000-815f-401bd9867cfa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 76.2 0)
+			(at 37.6926 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17408,7 +17408,7 @@
 	)
 	(global_label "DRAM_CKE1_B"
 		(shape output)
-		(at 45.72 114.3 180)
+		(at 48.26 114.3 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17418,7 +17418,7 @@
 		)
 		(uuid "4d36fbef-ac7f-4e6b-9add-6450ef9af036")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 34.3133 114.3 0)
+			(at 36.8533 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17429,7 +17429,7 @@
 	)
 	(global_label "DRAM_CA4_B"
 		(shape output)
-		(at 45.72 139.7 180)
+		(at 48.26 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17439,7 +17439,7 @@
 		)
 		(uuid "50938df7-91c6-4e99-a6a7-697d7a21d6e9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 139.7 0)
+			(at 37.6926 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17450,7 +17450,7 @@
 	)
 	(global_label "DRAM_CA2_B"
 		(shape output)
-		(at 45.72 134.62 180)
+		(at 48.26 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17460,7 +17460,7 @@
 		)
 		(uuid "5180f9f6-9e0f-45a6-9da9-6f424396c702")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 134.62 0)
+			(at 37.6926 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17513,7 +17513,7 @@
 	)
 	(global_label "DRAM_CA0_B"
 		(shape output)
-		(at 45.72 129.54 180)
+		(at 48.26 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17523,7 +17523,7 @@
 		)
 		(uuid "59d9d443-1051-48e5-8e26-4e593f6f7ae9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 129.54 0)
+			(at 37.6926 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17534,7 +17534,7 @@
 	)
 	(global_label "DRAM_CA3_A"
 		(shape output)
-		(at 45.72 83.82 180)
+		(at 48.26 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17544,7 +17544,7 @@
 		)
 		(uuid "5a58c3c2-c38e-4019-ba52-f3d3b7681e56")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 83.82 0)
+			(at 37.6926 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17849,7 +17849,7 @@
 	)
 	(global_label "DRAM_CA3_B"
 		(shape output)
-		(at 45.72 137.16 180)
+		(at 48.26 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17859,7 +17859,7 @@
 		)
 		(uuid "7c35907f-cd78-4b3b-8b17-22cf51d92c19")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 137.16 0)
+			(at 37.6926 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18101,7 +18101,7 @@
 	)
 	(global_label "DRAM_CA2_A"
 		(shape output)
-		(at 45.72 81.28 180)
+		(at 48.26 81.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18111,7 +18111,7 @@
 		)
 		(uuid "94718a12-da57-4c52-a4ec-6f5f4cdfbb65")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 81.28 0)
+			(at 37.6926 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18143,7 +18143,7 @@
 	)
 	(global_label "DRAM_CA5_A"
 		(shape output)
-		(at 45.72 88.9 180)
+		(at 48.26 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18153,7 +18153,7 @@
 		)
 		(uuid "9a64769c-8e1e-4bf4-90e5-a730da5a5200")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 88.9 0)
+			(at 37.6926 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18164,7 +18164,7 @@
 	)
 	(global_label "DRAM_CA5_B"
 		(shape output)
-		(at 45.72 142.24 180)
+		(at 48.26 142.24 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18174,7 +18174,7 @@
 		)
 		(uuid "9cd0718f-257a-4aea-aa98-cd94d700cac9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 142.24 0)
+			(at 37.6926 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18248,7 +18248,7 @@
 	)
 	(global_label "DRAM_CKB_N"
 		(shape output)
-		(at 45.72 124.46 180)
+		(at 48.26 124.46 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18258,7 +18258,7 @@
 		)
 		(uuid "aa6dbe5c-b1c0-45f2-be0e-7d27e1b90703")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 124.46 0)
+			(at 37.6926 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18373,7 +18373,7 @@
 	)
 	(global_label "DRAM_CKB_P"
 		(shape output)
-		(at 45.72 121.92 180)
+		(at 48.26 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18383,7 +18383,7 @@
 		)
 		(uuid "bf9f6677-75ad-4a24-86ed-6efd117263bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 121.92 0)
+			(at 37.6926 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18457,7 +18457,7 @@
 	)
 	(global_label "DRAM_CA1_B"
 		(shape output)
-		(at 45.72 132.08 180)
+		(at 48.26 132.08 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18467,7 +18467,7 @@
 		)
 		(uuid "d22cf7d6-63aa-4865-bedb-f4ce90d8e03b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.1526 132.08 0)
+			(at 37.6926 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18520,7 +18520,7 @@
 	)
 	(global_label "DRAM_nCS1_B"
 		(shape output)
-		(at 45.72 104.14 180)
+		(at 48.26 104.14 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18530,7 +18530,7 @@
 		)
 		(uuid "d83797fd-e140-4253-b502-2bb3c28bfa5c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 34.3133 104.14 0)
+			(at 36.8533 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18709,7 +18709,7 @@
 	)
 	(global_label "DRAM_CKE0_B"
 		(shape output)
-		(at 45.72 111.76 180)
+		(at 48.26 111.76 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18719,7 +18719,7 @@
 		)
 		(uuid "fe19d309-e639-4bfb-b61e-ae29374cedba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 34.3133 111.76 0)
+			(at 36.8533 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18752,7 +18752,7 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 116.84 45.72) (xy 116.84 80.264) (xy 100.33 80.518) (xy 100.33 45.72)
+				(xy 49.53 115.57) (xy 49.53 100.33) (xy 33.02 100.33) (xy 33.02 115.57)
 			)
 			(stroke
 				(width 0)
@@ -18761,13 +18761,13 @@
 			(fill
 				(type none)
 			)
-			(uuid 041e598f-858e-436d-ae83-0159b2f2c72b)
+			(uuid 06c4f698-07fa-4ad5-a22c-57c6581d9518)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 114.3 118.11) (xy 114.554 151.638) (xy 99.314 151.638) (xy 99.06 118.11)
+				(xy 49.53 125.73) (xy 49.53 120.65) (xy 33.02 120.65) (xy 33.02 125.73)
 			)
 			(stroke
 				(width 0)
@@ -18776,13 +18776,13 @@
 			(fill
 				(type none)
 			)
-			(uuid 1abf6b48-3354-4f14-9503-e39b1275c142)
+			(uuid 3e3bfdda-45f5-4570-9ba3-ebb1ddfe3430)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 116.84 153.67) (xy 116.84 187.96) (xy 101.6 187.96) (xy 101.6 153.67)
+				(xy 99.06 82.55) (xy 99.06 107.95) (xy 116.84 107.95) (xy 116.84 82.55)
 			)
 			(stroke
 				(width 0)
@@ -18791,13 +18791,13 @@
 			(fill
 				(type none)
 			)
-			(uuid 56e12256-68e1-4006-8b48-e315119ca94b)
+			(uuid 4829605f-44c6-4bc6-bb16-082dd9bb200f)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 45.72 120.65) (xy 45.72 125.73) (xy 30.48 125.73) (xy 30.48 120.65)
+				(xy 99.06 153.67) (xy 99.06 179.07) (xy 116.84 179.07) (xy 116.84 153.67)
 			)
 			(stroke
 				(width 0)
@@ -18806,13 +18806,13 @@
 			(fill
 				(type none)
 			)
-			(uuid 5f9ae9b3-74c2-47b4-9df9-5934f5629967)
+			(uuid 4d7550d1-aa2b-4908-97bf-b911a583ae16)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 46.99 73.66) (xy 46.99 90.678) (xy 31.75 90.678) (xy 31.75 73.66)
+				(xy 99.06 46.99) (xy 99.06 72.39) (xy 116.84 72.39) (xy 116.84 46.99)
 			)
 			(stroke
 				(width 0)
@@ -18821,13 +18821,13 @@
 			(fill
 				(type none)
 			)
-			(uuid 6d4b96f5-596e-47ab-95f5-887edcb9ef33)
+			(uuid 7430ac81-ee97-43b2-8073-e22755540f96)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 48.26 46.99) (xy 48.26 64.008) (xy 33.02 64.008) (xy 33.02 46.99)
+				(xy 33.02 128.27) (xy 49.53 128.27) (xy 49.53 143.51) (xy 33.02 143.51)
 			)
 			(stroke
 				(width 0)
@@ -18836,13 +18836,13 @@
 			(fill
 				(type none)
 			)
-			(uuid 7f3c3eee-0871-49ad-bd06-e3fb809fd75d)
+			(uuid 7e48d698-7b60-46e1-a909-ead02591a4e0)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 114.3 82.55) (xy 114.3 116.078) (xy 99.06 116.078) (xy 99.06 82.55)
+				(xy 99.06 181.61) (xy 116.84 181.61) (xy 116.84 186.69) (xy 99.06 186.69)
 			)
 			(stroke
 				(width 0)
@@ -18851,13 +18851,13 @@
 			(fill
 				(type none)
 			)
-			(uuid a6e9a3e4-1902-455b-b09c-454167966b0f)
+			(uuid 88c65cd5-986c-4c56-baad-e8f0fd428bf0)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 45.72 125.73) (xy 45.72 142.748) (xy 30.48 142.748) (xy 30.48 125.73)
+				(xy 49.53 62.23) (xy 49.53 46.99) (xy 33.02 46.99) (xy 33.02 62.23)
 			)
 			(stroke
 				(width 0)
@@ -18866,13 +18866,13 @@
 			(fill
 				(type none)
 			)
-			(uuid c4c07aac-59c7-493b-8008-cb01b71239d4)
+			(uuid 949f56f1-d5ec-4dbc-a143-18b31e0550d1)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 45.72 100.33) (xy 45.72 117.348) (xy 30.48 117.348) (xy 30.48 100.33)
+				(xy 99.06 74.93) (xy 116.84 74.93) (xy 116.84 80.01) (xy 99.06 80.01)
 			)
 			(stroke
 				(width 0)
@@ -18881,187 +18881,160 @@
 			(fill
 				(type none)
 			)
-			(uuid c803874e-bf38-485d-acd0-d423c1ab8a6c)
+			(uuid a5275436-1da0-4d27-b340-db9ed99c5517)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 99.06 146.05) (xy 116.84 146.05) (xy 116.84 151.13) (xy 99.06 151.13)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid bdaad16c-be4f-44b6-a5fd-dc77de494837)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 99.06 110.49) (xy 116.84 110.49) (xy 116.84 115.57) (xy 99.06 115.57)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid bdcdb950-58fb-4835-a26c-c0ba4ebf9f00)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 99.06 118.11) (xy 99.06 143.51) (xy 116.84 143.51) (xy 116.84 118.11)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid d097ea02-b7cd-4e25-ad26-800dd907ffa7)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 49.53 72.39) (xy 49.53 67.31) (xy 33.02 67.31) (xy 33.02 72.39)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid eb87d1c0-e0b7-4534-9cd7-e5db4be0e5c4)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 33.02 74.93) (xy 49.53 74.93) (xy 49.53 90.17) (xy 33.02 90.17)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid f30cef42-d6dc-496c-a621-975f6cc34ba7)
 		)
 	)
 	(netclass_flag ""
-		(length 1)
+		(length 1.27)
 		(shape diamond)
-		(at 266.7 200.66 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(italic yes)
-				(color 255 255 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "04803ec9-101b-464d-a9f2-a37414be791a")
-		(property "Netclass" "NAND"
-			(at 268.0018 199.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-					(color 255 255 0 1)
-				)
-				(justify left)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 1)
-		(shape diamond)
-		(at 266.7 210.82 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(italic yes)
-				(color 255 255 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0556aadc-a0c2-48f1-b75d-306afed0d418")
-		(property "Netclass" "NAND"
-			(at 268.0018 209.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-					(color 255 255 0 1)
-				)
-				(justify left)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 114.3 118.11 270)
-		(fields_autoplaced yes)
+		(at 99.06 181.61 0)
 		(effects
 			(font
 				(size 1.016 1.016)
-				(color 0 255 255 1)
+				(color 255 0 255 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "08acc186-d958-4eda-8fd2-25f2706b8bb4")
-		(property "Netclass" "BYTE2"
-			(at 116.84 117.4496 90)
+		(uuid "048bd14d-173b-4877-8204-9c52301e663c")
+		(property "Netclass" "D_85"
+			(at 98.552 180.34 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
 			)
 		)
-		(property "Component Class" ""
-			(at -6.35 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
 	)
 	(netclass_flag ""
-		(length 1)
+		(length 1.27)
 		(shape diamond)
-		(at 266.7 198.12 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(italic yes)
-				(color 255 255 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "1f1df6bc-62b1-46d1-9d3a-105bd6a21847")
-		(property "Netclass" "NAND"
-			(at 268.0018 197.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-					(color 255 255 0 1)
-				)
-				(justify left)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 100.33 45.72 0)
-		(fields_autoplaced yes)
+		(at 99.06 46.99 0)
 		(effects
 			(font
 				(size 1.016 1.016)
-				(color 0 255 255 1)
+				(color 255 0 255 1)
 			)
 			(justify left bottom)
 		)
-		(uuid "338646a6-767f-4d8d-8e77-405f01c5c919")
-		(property "Netclass" "BYTE0"
-			(at 100.9904 43.18 0)
+		(uuid "2f898f83-26ee-402a-aa4e-068227d0867c")
+		(property "Netclass" "S_45"
+			(at 98.552 45.72 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
 			)
 		)
-		(property "Component Class" ""
-			(at -20.32 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
 	)
 	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 114.3 107.95 270)
-		(fields_autoplaced yes)
+		(length 1.27)
+		(shape dot)
+		(at 44.45 120.65 0)
 		(effects
 			(font
 				(size 1.016 1.016)
-				(color 0 255 255 1)
+				(color 255 0 255 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "3a465711-a77a-424c-9361-0bd7a3ee6dbe")
-		(property "Netclass" "BYTE1"
-			(at 116.84 107.2896 90)
+		(uuid "402c0efe-34de-428c-b273-3259491f4bdd")
+		(property "Netclass" "DRAM_CKB"
+			(at 45.085 119.38 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
-			)
-		)
-		(property "Component Class" ""
-			(at -6.35 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
 			)
 		)
 	)
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 33.02 58.42 90)
+		(at 33.02 46.99 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19071,16 +19044,16 @@
 		)
 		(uuid "46c724cc-ec11-449e-bf01-b30e7747a86c")
 		(property "Netclass" "ACC_A"
-			(at 23.622 58.674 0)
+			(at 39.37 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Component Class" ""
-			(at -87.63 12.7 0)
+			(at 78.74 -73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19090,9 +19063,57 @@
 		)
 	)
 	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 99.06 82.55 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a289555-3dcc-47bb-b262-aee372c55b98")
+		(property "Netclass" "S_45"
+			(at 98.552 81.28 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 49.53 46.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b270621-2190-4055-acde-8ab90dafe49c")
+		(property "Netclass" "S_45"
+			(at 49.022 45.72 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
 		(length 1)
 		(shape diamond)
-		(at 266.7 208.28 0)
+		(at 323.85 228.6 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19102,14 +19123,94 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4f3ffb8e-d948-45ac-b643-61b702a44fb0")
+		(uuid "4da33d3b-7568-43d6-b393-42765e887a09")
 		(property "Netclass" "NAND"
-			(at 268.0018 207.28 0)
+			(at 325.1518 227.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 					(italic yes)
 					(color 255 255 0 1)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 100.33 181.61 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b3a641d-36eb-46db-9879-d2232d58f9cb")
+		(property "Netclass" "BYTE3"
+			(at 106.68 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 146.05 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 49.53 100.33 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "67106a3d-b615-4c80-ad94-af83f8298a87")
+		(property "Netclass" "S_45"
+			(at 49.022 99.06 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 49.53 152.4 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6944081a-0d59-4557-a680-d099caf5942a")
+		(property "Netclass" "S_45"
+			(at 49.022 151.13 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
 			)
@@ -19118,7 +19219,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 30.48 127 90)
+		(at 100.33 110.49 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19126,18 +19227,128 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "67ee932c-08d0-460e-97da-a7de56bdd136")
+		(uuid "6e80cb60-b5cc-4804-920c-a4373606eb9c")
+		(property "Netclass" "BYTE1"
+			(at 106.68 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 146.05 -10.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 49.53 74.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7052ca45-cfc5-4f34-bbbb-abe8427b933a")
+		(property "Netclass" "S_45"
+			(at 49.022 73.66 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 99.06 110.49 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "71c5e7a1-51e3-4e53-bd46-e9a55b1a81a3")
+		(property "Netclass" "D_85"
+			(at 98.552 109.22 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 101.6 118.11 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "751118d5-3c2e-468e-98ad-f2874f4719e0")
+		(property "Netclass" "BYTE2"
+			(at 107.95 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 147.32 -2.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 33.02 128.27 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7eca3191-5211-44e6-9662-784d9409bafd")
 		(property "Netclass" "ACC_B"
-			(at 21.082 127.254 0)
+			(at 39.37 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Component Class" ""
-			(at -90.17 81.28 0)
+			(at 78.74 7.62 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19147,52 +19358,48 @@
 		)
 	)
 	(netclass_flag ""
-		(length 1)
+		(length 1.27)
 		(shape diamond)
-		(at 266.7 193.04 0)
-		(fields_autoplaced yes)
+		(at 99.06 74.93 0)
 		(effects
 			(font
-				(size 1.27 1.27)
-				(italic yes)
-				(color 255 255 0 1)
+				(size 1.016 1.016)
+				(color 255 0 255 1)
 			)
 			(justify left bottom)
 		)
-		(uuid "7b86e8f4-b750-42f2-84ad-9a997e570cc5")
-		(property "Netclass" "NAND"
-			(at 268.0018 192.04 0)
+		(uuid "8e3494cd-8659-4acd-9781-d644d4995dfd")
+		(property "Netclass" "D_85"
+			(at 98.552 73.66 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
-					(size 1.27 1.27)
-					(italic yes)
-					(color 255 255 0 1)
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
 			)
 		)
 	)
 	(netclass_flag ""
-		(length 1)
+		(length 1.27)
 		(shape diamond)
-		(at 266.7 195.58 0)
-		(fields_autoplaced yes)
+		(at 99.06 118.11 0)
 		(effects
 			(font
-				(size 1.27 1.27)
-				(italic yes)
-				(color 255 255 0 1)
+				(size 1.016 1.016)
+				(color 255 0 255 1)
 			)
 			(justify left bottom)
 		)
-		(uuid "88fce8fe-20b3-49d4-ab54-6b9fc35b5729")
-		(property "Netclass" "NAND"
-			(at 268.0018 194.58 0)
+		(uuid "8f9f5f70-cc2b-47f8-87bf-3e4e31d9a7dc")
+		(property "Netclass" "S_45"
+			(at 98.552 116.84 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
-					(size 1.27 1.27)
-					(italic yes)
-					(color 255 255 0 1)
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
 			)
@@ -19201,7 +19408,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 31.75 74.93 90)
+		(at 101.6 82.55 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19209,18 +19416,97 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "98e5b7c1-68bf-40fa-9dd2-3ee9cb4e991b")
-		(property "Netclass" "ACC_A"
-			(at 22.352 75.184 0)
+		(uuid "8fbc45ba-738b-49a9-b7b2-1b7d8ac97c46")
+		(property "Netclass" "BYTE1"
+			(at 107.95 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Component Class" ""
-			(at -88.9 29.21 0)
+			(at 147.32 -38.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 49.53 128.27 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9319a690-64bc-46aa-91f0-88d21fb2b612")
+		(property "Netclass" "S_45"
+			(at 49.022 127 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape dot)
+		(at 45.72 67.31 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a2f8280-aa0a-4666-b3c7-924b51bbea50")
+		(property "Netclass" "DRAM_CKA"
+			(at 46.355 66.04 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 100.33 146.05 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a79dd8d9-d896-43f1-9d55-3c07426ed250")
+		(property "Netclass" "BYTE2"
+			(at 106.68 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 146.05 25.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19232,7 +19518,117 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 30.48 101.6 90)
+		(at 33.02 74.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "abcd2355-c2c9-49e2-b051-8d565e13fd76")
+		(property "Netclass" "ACC_A"
+			(at 39.37 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 78.74 -45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 101.6 153.67 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7908652-e0aa-4cb1-9b1d-393c07f7ab80")
+		(property "Netclass" "BYTE3"
+			(at 107.95 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 147.32 33.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 43.18 67.31 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9522c42-1734-428a-978b-3ed50a7f8805")
+		(property "Netclass" "D_85"
+			(at 42.672 66.04 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 99.06 146.05 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "be04c343-f1eb-4775-b6a0-03c24aae1950")
+		(property "Netclass" "D_85"
+			(at 98.552 144.78 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 33.02 100.33 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19242,16 +19638,16 @@
 		)
 		(uuid "c4037b77-5b8a-471f-81a9-f7e4656918f8")
 		(property "Netclass" "ACC_B"
-			(at 21.082 101.854 0)
+			(at 39.37 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Component Class" ""
-			(at -90.17 55.88 0)
+			(at 78.74 -20.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19263,7 +19659,38 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 30.48 120.65 90)
+		(at 33.02 67.31 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3eb0261-309e-4ccd-a5a3-2ffe69320ac1")
+		(property "Netclass" "ACC_A"
+			(at 39.37 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 78.74 -53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 33.02 120.65 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19273,16 +19700,16 @@
 		)
 		(uuid "d4965628-60ee-45a7-a62a-4aa1a084bebb")
 		(property "Netclass" "CK_B"
-			(at 21.082 120.904 0)
+			(at 38.1 120.015 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Component Class" ""
-			(at -90.17 74.93 0)
+			(at 78.74 0 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19292,52 +19719,48 @@
 		)
 	)
 	(netclass_flag ""
-		(length 1)
+		(length 1.27)
 		(shape diamond)
-		(at 266.7 205.74 0)
-		(fields_autoplaced yes)
+		(at 41.91 120.65 0)
 		(effects
 			(font
-				(size 1.27 1.27)
-				(italic yes)
-				(color 255 255 0 1)
+				(size 1.016 1.016)
+				(color 255 0 255 1)
 			)
 			(justify left bottom)
 		)
-		(uuid "ec6c3778-a951-4175-b5d7-1c74296c222d")
-		(property "Netclass" "NAND"
-			(at 268.0018 204.74 0)
+		(uuid "e7dcd3a7-51b9-4c47-9d40-fc005cd51e1a")
+		(property "Netclass" "D_85"
+			(at 41.402 119.38 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
-					(size 1.27 1.27)
-					(italic yes)
-					(color 255 255 0 1)
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
 			)
 		)
 	)
 	(netclass_flag ""
-		(length 1)
+		(length 1.27)
 		(shape diamond)
-		(at 266.7 203.2 0)
-		(fields_autoplaced yes)
+		(at 99.06 153.67 0)
 		(effects
 			(font
-				(size 1.27 1.27)
-				(italic yes)
-				(color 255 255 0 1)
+				(size 1.016 1.016)
+				(color 255 0 255 1)
 			)
 			(justify left bottom)
 		)
-		(uuid "f3fdbcb7-8350-4643-be3a-86e84dca1802")
-		(property "Netclass" "NAND"
-			(at 268.0018 202.2 0)
+		(uuid "e8c21e1a-ec1f-4bd5-bd49-471ab426773b")
+		(property "Netclass" "S_45"
+			(at 98.552 152.4 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
-					(size 1.27 1.27)
-					(italic yes)
-					(color 255 255 0 1)
+					(size 0.254 0.254)
+					(color 255 0 255 1)
 				)
 				(justify left)
 			)
@@ -19346,27 +19769,57 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 116.84 153.67 270)
-		(fields_autoplaced yes)
+		(at 101.6 74.93 0)
 		(effects
 			(font
 				(size 1.016 1.016)
 				(color 0 255 255 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "f5368329-b465-4502-8b1c-c238cf689e99")
-		(property "Netclass" "BYTE3"
-			(at 119.38 153.0096 90)
+		(uuid "e9c6932e-f28f-4116-bad5-a2d12670e363")
+		(property "Netclass" "BYTE0"
+			(at 107.95 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Component Class" ""
-			(at -3.81 107.95 0)
+			(at 147.32 -45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 101.6 46.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 0 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f05b7a40-8bb9-4374-9075-13e05af47e2f")
+		(property "Netclass" "BYTE0"
+			(at 107.95 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 147.32 -73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)

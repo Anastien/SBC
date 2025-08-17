@@ -88,69 +88,154 @@
           "width": 0.14
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|132915481|125745014|da7d88b2-1108-43d6-8035-df6fcfd30467|f9d02922-40e7-4c9b-81f8-a1912247adbc",
+          ""
+        ],
+        [
+          "clearance|132915481|128195014|da7d88b2-1108-43d6-8035-df6fcfd30467|0a5ecc2c-5294-4c6b-813c-e92f2c5cbf2f",
+          ""
+        ],
+        [
+          "clearance|72915481|124895014|8ca04cd1-5aa8-417e-b048-0722da886fd2|3f8d9043-ede3-4a33-8aaa-dc4c2b1a7bed",
+          ""
+        ],
+        [
+          "clearance|72915481|128195014|8ca04cd1-5aa8-417e-b048-0722da886fd2|e73ff672-7204-4a66-aa6d-77322bff7415",
+          ""
+        ],
+        [
+          "solder_mask_bridge|132790481|125320014|e23e281c-9862-494b-b9aa-4b402a91347d|f9d02922-40e7-4c9b-81f8-a1912247adbc",
+          ""
+        ],
+        [
+          "solder_mask_bridge|132790481|125720014|83f2f2a6-4062-4231-92c3-74f3ac0df3b9|f9d02922-40e7-4c9b-81f8-a1912247adbc",
+          ""
+        ],
+        [
+          "solder_mask_bridge|132790481|127370014|2da6025c-c7c3-4674-a250-74da2c97d37a|0a5ecc2c-5294-4c6b-813c-e92f2c5cbf2f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|132790481|127770014|ef858e59-9754-45d6-8497-9faaa2d947ba|0a5ecc2c-5294-4c6b-813c-e92f2c5cbf2f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|132915481|125745014|da7d88b2-1108-43d6-8035-df6fcfd30467|f9d02922-40e7-4c9b-81f8-a1912247adbc",
+          ""
+        ],
+        [
+          "solder_mask_bridge|132915481|128195014|da7d88b2-1108-43d6-8035-df6fcfd30467|0a5ecc2c-5294-4c6b-813c-e92f2c5cbf2f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|133615481|126545014|2da6025c-c7c3-4674-a250-74da2c97d37a|da7d88b2-1108-43d6-8035-df6fcfd30467",
+          ""
+        ],
+        [
+          "solder_mask_bridge|133615481|126545014|83f2f2a6-4062-4231-92c3-74f3ac0df3b9|da7d88b2-1108-43d6-8035-df6fcfd30467",
+          ""
+        ],
+        [
+          "solder_mask_bridge|72215481|126545014|b2d9d358-5628-42d7-a878-c964d1c8206c|8ca04cd1-5aa8-417e-b048-0722da886fd2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|72215481|127105014|5efcf431-671b-4f34-aad5-479259490ae7|8ca04cd1-5aa8-417e-b048-0722da886fd2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|72880481|127770014|6212d28d-79e4-489c-a4d3-32d33f553ec1|8ca04cd1-5aa8-417e-b048-0722da886fd2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|72915481|124895014|8ca04cd1-5aa8-417e-b048-0722da886fd2|3f8d9043-ede3-4a33-8aaa-dc4c2b1a7bed",
+          ""
+        ],
+        [
+          "solder_mask_bridge|72915481|127770014|5efcf431-671b-4f34-aad5-479259490ae7|e73ff672-7204-4a66-aa6d-77322bff7415",
+          ""
+        ],
+        [
+          "solder_mask_bridge|72915481|128195014|8ca04cd1-5aa8-417e-b048-0722da886fd2|e73ff672-7204-4a66-aa6d-77322bff7415",
+          ""
+        ],
+        [
+          "solder_mask_bridge|73040481|125320014|cdcf5d10-63a5-413e-8db0-51cdc4111a94|3f8d9043-ede3-4a33-8aaa-dc4c2b1a7bed",
+          ""
+        ],
+        [
+          "solder_mask_bridge|73040481|125720014|b2d9d358-5628-42d7-a878-c964d1c8206c|3f8d9043-ede3-4a33-8aaa-dc4c2b1a7bed",
+          ""
+        ],
+        [
+          "solder_mask_bridge|73040481|127770014|6212d28d-79e4-489c-a4d3-32d33f553ec1|e73ff672-7204-4a66-aa6d-77322bff7415",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
       "rule_severities": {
-        "annular_width": "ignore",
-        "clearance": "ignore",
-        "connection_width": "ignore",
-        "copper_edge_clearance": "ignore",
-        "copper_sliver": "ignore",
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "error",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "error",
         "courtyards_overlap": "ignore",
-        "creepage": "ignore",
+        "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
-        "drill_out_of_range": "ignore",
-        "duplicate_footprints": "ignore",
-        "extra_footprint": "ignore",
-        "footprint": "ignore",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "error",
+        "extra_footprint": "error",
+        "footprint": "error",
         "footprint_filters_mismatch": "ignore",
-        "footprint_symbol_mismatch": "ignore",
+        "footprint_symbol_mismatch": "error",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "ignore",
+        "hole_clearance": "error",
         "hole_near_hole": "error",
         "hole_to_hole": "error",
-        "holes_co_located": "ignore",
-        "invalid_outline": "ignore",
-        "isolated_copper": "ignore",
-        "item_on_disabled_layer": "ignore",
-        "items_not_allowed": "ignore",
+        "holes_co_located": "error",
+        "invalid_outline": "error",
+        "isolated_copper": "error",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
         "length_out_of_range": "error",
-        "lib_footprint_issues": "ignore",
-        "lib_footprint_mismatch": "ignore",
-        "malformed_courtyard": "ignore",
-        "microvia_drill_out_of_range": "ignore",
-        "mirrored_text_on_front_layer": "ignore",
-        "missing_courtyard": "ignore",
-        "missing_footprint": "ignore",
-        "net_conflict": "ignore",
-        "nonmirrored_text_on_back_layer": "ignore",
-        "npth_inside_courtyard": "ignore",
-        "padstack": "ignore",
+        "lib_footprint_issues": "error",
+        "lib_footprint_mismatch": "error",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "error",
+        "missing_courtyard": "error",
+        "missing_footprint": "error",
+        "net_conflict": "error",
+        "nonmirrored_text_on_back_layer": "error",
+        "npth_inside_courtyard": "warning",
+        "padstack": "error",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "ignore",
+        "silk_edge_clearance": "warning",
         "silk_over_copper": "ignore",
         "silk_overlap": "ignore",
         "skew_out_of_range": "error",
-        "solder_mask_bridge": "ignore",
-        "starved_thermal": "ignore",
-        "text_height": "ignore",
-        "text_on_edge_cuts": "ignore",
-        "text_thickness": "ignore",
-        "through_hole_pad_without_hole": "ignore",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "error",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "error",
+        "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
-        "track_angle": "ignore",
-        "track_dangling": "ignore",
-        "track_segment_length": "ignore",
-        "track_width": "ignore",
+        "track_angle": "error",
+        "track_dangling": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
         "tracks_crossing": "error",
-        "unconnected_items": "ignore",
-        "unresolved_variable": "ignore",
-        "via_dangling": "ignore",
-        "zones_intersect": "ignore"
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "error",
+        "zones_intersect": "error"
       },
       "rules": {
         "max_error": 0.005,
@@ -173,12 +258,12 @@
         "solder_mask_clearance": 0.0,
         "solder_mask_min_width": 0.0,
         "solder_mask_to_copper_clearance": 0.0,
-        "use_height_for_length_calcs": true
+        "use_height_for_length_calcs": false
       },
       "teardrop_options": [
         {
           "td_onpthpad": true,
-          "td_onroundshapesonly": true,
+          "td_onroundshapesonly": false,
           "td_onsmdpad": true,
           "td_ontrackend": true,
           "td_onvia": true
@@ -594,24 +679,9 @@
         "line_style": 0,
         "microvia_diameter": 0.4,
         "microvia_drill": 0.2,
-        "name": "DRamSE",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 9,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
-        "via_diameter": 0.3,
-        "via_drill": 0.15,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.1,
-        "line_style": 0,
-        "microvia_diameter": 0.4,
-        "microvia_drill": 0.2,
         "name": "D_85",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 10,
+        "priority": 9,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.811,
         "via_diameter": 0.3,
@@ -638,7 +708,7 @@
         "microvia_drill": 0.2,
         "name": "L5V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 11,
+        "priority": 10,
         "schematic_color": "rgb(0, 72, 0)",
         "track_width": 0.25,
         "via_diameter": 0.3,
@@ -907,243 +977,325 @@
         ""
       ],
       "DRAM_CA0_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CA0_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_CA1_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CA1_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_CA2_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CA2_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_CA3_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CA3_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_CA4_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CA4_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_CA5_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CA5_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_CKA_N": [
+        "ACC_A",
+        "DRAM_CKA",
         "D_85"
       ],
       "DRAM_CKA_P": [
+        "ACC_A",
+        "DRAM_CKA",
         "D_85"
       ],
       "DRAM_CKB_N": [
-        "CK_B"
+        "CK_B",
+        "DRAM_CKB",
+        "D_85"
       ],
       "DRAM_CKB_P": [
-        "CK_B"
+        "CK_B",
+        "DRAM_CKB",
+        "D_85"
       ],
       "DRAM_CKE0_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CKE0_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_CKE1_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_CKE1_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_DM0": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DM1": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DM2": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DM3": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ0": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ1": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ10": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQ11": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQ12": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQ13": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQ14": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQ15": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQ16": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ17": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ18": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ19": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ2": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ20": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ21": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ22": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ23": [
-        "BYTE2"
+        "BYTE2",
+        "S_45"
       ],
       "DRAM_DQ24": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ25": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ26": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ27": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ28": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ29": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ3": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ30": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ31": [
-        "BYTE3"
+        "BYTE3",
+        "S_45"
       ],
       "DRAM_DQ4": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ5": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ6": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ7": [
-        "BYTE0"
+        "BYTE0",
+        "S_45"
       ],
       "DRAM_DQ8": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQ9": [
-        "BYTE1"
+        "BYTE1",
+        "S_45"
       ],
       "DRAM_DQS0_N": [
-        "BYTE0"
+        "BYTE0",
+        "D_85"
       ],
       "DRAM_DQS0_P": [
-        "BYTE0"
+        "BYTE0",
+        "D_85"
       ],
       "DRAM_DQS1_N": [
-        "BYTE1"
+        "BYTE1",
+        "D_85"
       ],
       "DRAM_DQS1_P": [
-        "BYTE1"
+        "BYTE1",
+        "D_85"
       ],
       "DRAM_DQS2_N": [
-        "BYTE2"
+        "BYTE2",
+        "D_85"
       ],
       "DRAM_DQS2_P": [
-        "BYTE2"
+        "BYTE2",
+        "D_85"
       ],
       "DRAM_DQS3_N": [
-        "BYTE3"
+        "BYTE3",
+        "D_85"
       ],
       "DRAM_DQS3_P": [
-        "BYTE3"
+        "BYTE3",
+        "D_85"
       ],
       "DRAM_VREF": [
         ""
       ],
       "DRAM_nCS0_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_nCS0_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_nCS1_A": [
-        "ACC_A"
+        "ACC_A",
+        "S_45"
       ],
       "DRAM_nCS1_B": [
-        "ACC_B"
+        "ACC_B",
+        "S_45"
       ],
       "DRAM_nRST": [
-        ""
+        "S_45"
       ],
       "DSI_CLK_N": [
+        "DSI",
         "D_100"
       ],
       "DSI_CLK_P": [
+        "DSI",
         "D_100"
       ],
       "DSI_D0_N": [
+        "DSI",
         "D_100"
       ],
       "DSI_D0_P": [
+        "DSI",
         "D_100"
       ],
       "DSI_D1_N": [
+        "DSI",
         "D_100"
       ],
       "DSI_D1_P": [
+        "DSI",
         "D_100"
       ],
       "DSI_D2_N": [
+        "DSI",
         "D_100"
       ],
       "DSI_D2_P": [
+        "DSI",
         "D_100"
       ],
       "DSI_D3_N": [
+        "DSI",
         "D_100"
       ],
       "DSI_D3_P": [
+        "DSI",
         "D_100"
       ],
       "ENET_INT": [
@@ -1213,31 +1365,31 @@
         ""
       ],
       "GBE0_MDI0_N": [
-        ""
+        "D_100"
       ],
       "GBE0_MDI0_P": [
-        ""
+        "D_100"
       ],
       "GBE0_MDI1_N": [
-        ""
+        "D_100"
       ],
       "GBE0_MDI1_P": [
-        ""
+        "D_100"
       ],
       "GBE0_MDI2_N": [
-        ""
+        "D_100"
       ],
       "GBE0_MDI2_P": [
-        ""
+        "D_100"
       ],
       "GBE0_MDI3_N": [
-        ""
+        "D_100"
       ],
       "GBE0_MDI3_P": [
-        ""
+        "D_100"
       ],
       "GND": [
-        "D_90"
+        "USB"
       ],
       "GPIO0": [
         ""
@@ -1705,7 +1857,7 @@
         ""
       ],
       "Net-(U9M-USB1_RESREF)": [
-        "D_90"
+        "USB"
       ],
       "Net-(U9M-USB1_RX_N)": [
         ""
@@ -1720,7 +1872,7 @@
         ""
       ],
       "Net-(U9M-USB2_RESREF)": [
-        "D_90"
+        "USB"
       ],
       "Net-(U9M-USB2_RX_N)": [
         ""
@@ -1798,67 +1950,89 @@
         ""
       ],
       "SD1_CLK": [
-        ""
+        "SD1",
+        "S_50"
       ],
       "SD1_CMD": [
-        ""
+        "SD1",
+        "S_50"
       ],
       "SD1_D0": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_D1": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_D2": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_D3": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_D4": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_D5": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_D6": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_D7": [
-        "NAND"
+        "SD1",
+        "S_50"
       ],
       "SD1_STROBE": [
-        ""
+        "NAND",
+        "SD1",
+        "S_50"
       ],
       "SD1_nRST": [
-        ""
+        "SD1",
+        "S_50"
       ],
       "SD2_CLK": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_CMD": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_D0": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_D1": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_D2": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_D3": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_WP": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_nCD": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SD2_nRST": [
-        ""
+        "SD2",
+        "S_50"
       ],
       "SPI1_MISO": [
         ""
@@ -1942,7 +2116,7 @@
         "D_90"
       ],
       "USB1_VBUS": [
-        "D_90"
+        "USB"
       ],
       "USB2_DN": [
         "D_90"
@@ -1972,7 +2146,7 @@
         "D_90"
       ],
       "USB2_VBUS": [
-        "D_90"
+        "USB"
       ],
       "VBAT": [
         ""
@@ -2928,7 +3102,7 @@
     },
     "netclass_patterns": [
       {
-        "netclass": "DRamSE",
+        "netclass": "Default",
         "pattern": "DRAM*"
       },
       {
