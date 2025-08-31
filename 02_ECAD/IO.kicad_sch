@@ -12344,7 +12344,7 @@
 	(text_box ""
 		(exclude_from_sim no)
 		(at 249.682 17.78 0)
-		(size 8.636 21.59)
+		(size 11.303 21.59)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -12738,6 +12738,12 @@
 		(uuid "3bbeef40-dc0a-492c-9eec-9fb9ff415d6c")
 	)
 	(junction
+		(at 256.54 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d67de3b-b3b1-4fdd-8a40-e3cb19ea65bb")
+	)
+	(junction
 		(at 220.98 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12922,12 +12928,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62aac57f-c774-408a-985e-97d8fa7d6ce5")
-	)
-	(junction
-		(at 259.08 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6928a5df-44ec-4bcf-a03f-5893b565452a")
 	)
 	(junction
 		(at 292.1 38.1)
@@ -14378,6 +14378,16 @@
 			(type default)
 		)
 		(uuid "121e91f1-d9a9-4330-b2a1-8d6dbe268e8b")
+	)
+	(wire
+		(pts
+			(xy 256.54 40.64) (xy 261.62 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1276b8ba-57c8-4859-96ba-37bd75520e5c")
 	)
 	(wire
 		(pts
@@ -17914,16 +17924,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 40.64) (xy 261.62 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c88404d-347c-4465-ae0d-ccf4d30ffa73")
-	)
-	(wire
-		(pts
 			(xy 203.2 38.1) (xy 203.2 43.18)
 		)
 		(stroke
@@ -17931,16 +17931,6 @@
 			(type default)
 		)
 		(uuid "7c8be250-c963-4fe0-925d-a6cbe3c2973f")
-	)
-	(wire
-		(pts
-			(xy 259.08 40.64) (xy 259.08 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ce797c4-a5e3-4710-a4eb-dd32a8255056")
 	)
 	(wire
 		(pts
@@ -18304,7 +18294,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 40.64) (xy 259.08 40.64)
+			(xy 248.92 40.64) (xy 256.54 40.64)
 		)
 		(stroke
 			(width 0)
@@ -19172,6 +19162,16 @@
 			(type default)
 		)
 		(uuid "a332e3fa-8b39-433d-ab5f-4c0d0fc39dd2")
+	)
+	(wire
+		(pts
+			(xy 259.08 38.1) (xy 259.08 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3990676-055c-4b42-8cb0-3a37a464868d")
 	)
 	(wire
 		(pts
@@ -20193,6 +20193,16 @@
 			(type default)
 		)
 		(uuid "c3efd41a-b2a2-4be9-b486-3d1c04f2e71e")
+	)
+	(wire
+		(pts
+			(xy 256.54 40.64) (xy 256.54 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3fa28b5-8ff2-4bcb-b8b1-a1af0012cb29")
 	)
 	(wire
 		(pts
@@ -21771,16 +21781,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 38.1) (xy 256.54 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f86448db-fac7-4008-a3dd-39117bbbc4c5")
-	)
-	(wire
-		(pts
 			(xy 66.04 86.36) (xy 66.04 91.44)
 		)
 		(stroke
@@ -22494,7 +22494,7 @@
 	)
 	(global_label "SD2_D1"
 		(shape bidirectional)
-		(at 243.84 91.44 270)
+		(at 264.16 91.44 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -22504,7 +22504,7 @@
 		)
 		(uuid "08bb6926-c351-4d34-9778-f077ae801549")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.84 99.5256 90)
+			(at 264.16 99.5256 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24552,7 +24552,7 @@
 	)
 	(global_label "SD2_CLK"
 		(shape output)
-		(at 264.16 91.44 270)
+		(at 248.92 91.44 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -24562,7 +24562,7 @@
 		)
 		(uuid "96d789c7-24c1-4786-a6c5-a154bb6bb7df")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 264.16 99.4898 90)
+			(at 248.92 99.4898 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24760,6 +24760,27 @@
 			)
 		)
 	)
+	(global_label "POR_B"
+		(shape output)
+		(at 259.08 38.1 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "a2ee1223-32b3-4d86-99f2-e2e920063148")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.08 30.9402 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PCIE2_NCLKREQ"
 		(shape output)
 		(at 220.98 175.26 180)
@@ -24877,27 +24898,6 @@
 		(uuid "b33cf98d-48cf-4af6-b12c-2349c3618cda")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 358.5832 233.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "SYS_NRST_OUT"
-		(shape input)
-		(at 256.54 38.1 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "b76bdbf9-0902-4e26-b335-34b30b519606")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 25.8541 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25097,7 +25097,7 @@
 	)
 	(global_label "SD2_D2"
 		(shape bidirectional)
-		(at 241.3 91.44 270)
+		(at 238.76 91.44 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -25107,7 +25107,7 @@
 		)
 		(uuid "cb62e917-494a-4f35-aa82-d435d79fc36f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.3 99.5256 90)
+			(at 238.76 99.5256 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25202,7 +25202,7 @@
 	)
 	(global_label "SD2_CMD"
 		(shape output)
-		(at 251.46 91.44 270)
+		(at 243.84 91.44 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -25212,7 +25212,7 @@
 		)
 		(uuid "d2724b74-fe55-4473-9440-128c3f8a05e7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.46 99.4898 90)
+			(at 243.84 99.4898 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25706,7 +25706,7 @@
 	)
 	(global_label "SD2_D3"
 		(shape bidirectional)
-		(at 238.76 91.44 270)
+		(at 241.3 91.44 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -25716,7 +25716,7 @@
 		)
 		(uuid "f6b02172-3a2d-4f9b-acec-35a7cf8a09b6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.76 99.5256 90)
+			(at 241.3 99.5256 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25937,7 +25937,7 @@
 	)
 	(global_label "SD2_D0"
 		(shape bidirectional)
-		(at 248.92 91.44 270)
+		(at 251.46 91.44 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -25947,7 +25947,7 @@
 		)
 		(uuid "fef472ce-2611-449a-8914-2ea2fa7eaf13")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 248.92 99.5256 90)
+			(at 251.46 99.5256 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29243,7 +29243,7 @@
 			)
 		)
 		(property "Value" "NANOT160AS"
-			(at 27.94 130.81 0)
+			(at 22.86 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43040,7 +43040,7 @@
 			)
 		)
 		(property "Value" "NANOT160AS"
-			(at 27.94 138.43 0)
+			(at 22.86 139.065 0)
 			(effects
 				(font
 					(size 1.27 1.27)

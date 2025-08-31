@@ -1,13 +1,16 @@
 (kicad_sch
-	(version 20241209)
+	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "ee0fd9a0-54b6-4dce-a6d7-3cfbe08a9513")
 	(paper "A3")
+	(title_block
+		(date "2025-08-20")
+	)
 	(lib_symbols)
 	(text "24V PWR IN"
 		(exclude_from_sim no)
-		(at 74.93 119.38 0)
+		(at 78.105 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15,9 +18,9 @@
 		)
 		(uuid "4b6f36b1-1277-4cd7-93bd-bcff0ce8e3ee")
 	)
-	(text "24V PWR IN"
+	(text "GND"
 		(exclude_from_sim no)
-		(at 74.93 127 0)
+		(at 81.915 130.175 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -319,18 +322,7 @@
 	)
 	(polyline
 		(pts
-			(xy 88.9 127) (xy 93.98 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 194 0 0 1)
-		)
-		(uuid "57829a72-c4c0-4596-84cc-8d86b17dc7c3")
-	)
-	(polyline
-		(pts
-			(xy 81.28 127) (xy 88.9 127)
+			(xy 84.455 130.175) (xy 92.075 130.175)
 		)
 		(stroke
 			(width 0)
@@ -398,17 +390,6 @@
 			(type default)
 		)
 		(uuid "72d65c80-be3b-4904-8444-a969a981f0fe")
-	)
-	(polyline
-		(pts
-			(xy 88.9 119.38) (xy 93.98 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 194 0 0 1)
-		)
-		(uuid "74fda3b2-317b-4c5f-9d4b-427776bbf139")
 	)
 	(polyline
 		(pts
@@ -562,7 +543,7 @@
 	)
 	(polyline
 		(pts
-			(xy 81.28 119.38) (xy 88.9 119.38)
+			(xy 84.455 128.27) (xy 92.075 128.27)
 		)
 		(stroke
 			(width 0)
@@ -630,4 +611,27 @@
 		)
 	)
 	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "ANAS_METWALLY_CSH.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WDeC50ZADakcSHwth4U7ILG4+ermDl85qeSRg5tC5X9BUWJyBnEYbFx+AtlAGUAawB9/Pnz
+				Owd7Wb0lEDwOgbr6LmIe2r3vkNzd08m8siZ9nTscDGk6B4+Wpdd8T99kEtZ5rCx70cenXPYS7tWT
+				oo7L6h8QsPjueYM1I/l8d5BjjTvVW4g66+udS45H1ZcgkmYDihlUBW8zzddRuM+7mGdsCy5Sp6WX
+				9vaqWupaNobmXr6PQxE+gTvI4JybOO4ai2/i5F6KPrY+3UzV/gzDcFILq77rzaFv65ebFFDB9xLu
+				YbcTs/WnrW8qcVHn6q36HcSktdG4eotjzbcYVXGx6ldLQMLdc5y5aC9EkFOnvbTXsIxaujuZUBaW
+				xYVQPEoRCGsN16x1zqu+htCuTMPshQ0KqQHHYUjUPe5M7E627kq4xpgb38EQ35znmAQrB+9Wtsop
+				f/XSEJXDXG+EPcFrHAptsXrswgKAgGUN9u08GC7MpT9/fsXo8z1W0ziCpI4nX4J6M+5wJt67nYP7
+				LqNWjWYZj2L5uMdfR7c9Fjar2YFmn2l2snmOjWNEFhSJwmoaNVDTqDfFHZB8vXMnt80O1XCglGqI
+				imFXYuEsfx1b5RCAn6AhRQWNTDAikhYkmQ5wRITkivOozfneuudTmnDbzpuAr1wKYl2dRa2S9SWs
+				Bo7vm9mRm3BW4BTdFoAFLjjHmpzXheSMzcpo4Mnbh84qWQgDozDxoIR0lciDxkOA8C241rxNmse8
+				CE7NM9WXDuIFZ7hn64kysHMkYfaO7nH/iQJ8xMGHBU5+HYd+LsuTqhkGmpHpFeiY0Qhn2xYON5rI
+				f3j2geKLxB7GnGfZ44JnARgiJdqsK2j6VWkOhl9u+moVgEEsS0kHQQLh7y6fASeoxO7ZvXFAA3Af
+				RyOC0bQHZYXN6m4XGuatpZWlJ4J4PKDoCU3qWnMrwwSwy6UAMoTpIrLVaBva6omiSd2W8ToJ786C
+				veCP6igBmkn49KLSswznzwEP8ro+jMusHy1AcQINJz6fvbMci66SQUTO9MZRQSp0EbxAxREtEewQ
+				aa08dsW1pFBgBhUYuWxAzo2oB/GLew0stH2otuoa/g==|
+			)
+			(checksum "573387D24A9E7D96EA7E70B307ACFC3F")
+		)
+	)
 )

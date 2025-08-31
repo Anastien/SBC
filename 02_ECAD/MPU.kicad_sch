@@ -166752,6 +166752,21 @@
 	(rule_area
 		(polyline
 			(pts
+				(xy 267.97 156.21) (xy 267.97 172.72) (xy 262.89 172.72) (xy 262.89 156.21)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 654b00a0-4711-4818-aa60-eed948e6adaa)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
 				(xy 227.33 127) (xy 227.33 109.22) (xy 265.43 109.22) (xy 265.43 127)
 			)
 			(stroke
@@ -167218,6 +167233,30 @@
 	)
 	(netclass_flag ""
 		(length 1.27)
+		(shape dot)
+		(at 262.89 172.72 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "816069f7-1005-40ef-81c3-8ba3665e6c60")
+		(property "Netclass" "RGMII_MD"
+			(at 266.954 173.99 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.508 0.508)
+					(color 255 0 255 1)
+				)
+				(justify right)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
 		(shape diamond)
 		(at 227.33 109.22 90)
 		(effects
@@ -167389,6 +167428,30 @@
 					(color 255 0 255 1)
 				)
 				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 267.97 172.72 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec7faebe-7280-4820-a944-1e31fc95464b")
+		(property "Netclass" "S_50"
+			(at 268.478 173.99 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
+					(color 255 0 255 1)
+				)
+				(justify right)
 			)
 		)
 	)

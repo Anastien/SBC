@@ -63,33 +63,94 @@
           "width": 0.13
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|133020000|127719000|505abf5c-855c-4c3b-9ca4-c41536c1f323|eb311460-0b95-40e6-ac7a-9c2a7b353767",
+          ""
+        ],
+        [
+          "clearance|133020000|130169000|505abf5c-855c-4c3b-9ca4-c41536c1f323|288199a1-99bc-4ed4-97e6-8e328360603f",
+          ""
+        ],
+        [
+          "clearance|73020000|126869000|bc65b95d-0650-46cf-b687-9764b040720b|d7e4fd32-14f2-4f0c-87c8-b812823a578d",
+          ""
+        ],
+        [
+          "clearance|73020000|130169000|bc65b95d-0650-46cf-b687-9764b040720b|1c377fd2-6eed-4f22-a8f8-a656a3c8cb2d",
+          ""
+        ],
+        [
+          "holes_co_located|137820000|130519000|2581613a-39a5-4dcf-bcf5-febb65bb30c1|f043832e-3c02-40ed-84af-e48fed94d3d9",
+          ""
+        ],
+        [
+          "holes_co_located|137820000|83519000|e251f972-efc2-4945-b034-f0e0a8dae2db|e7b70b11-e2b1-477e-bcd8-c2444ca0036c",
+          ""
+        ],
+        [
+          "holes_co_located|61820000|130519000|c7495ca0-f543-48e8-9eae-069fd5c15b73|fa46167e-a96f-4fc9-8cff-66ea5c938775",
+          ""
+        ],
+        [
+          "holes_co_located|61820000|83519000|963087e2-ea43-4eb2-9986-756bcf171782|a5dbcd34-a7ab-4e3d-b151-1607ece5b19a",
+          ""
+        ],
+        [
+          "items_not_allowed|141820000|119084000|64c593fb-1586-43c4-8a95-fcbae55233bd|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "length_out_of_range|100270000|125819000|8012d694-3fd7-44e4-afb0-19c374b99b03|b94af971-6682-415f-9399-4c264f452bfc",
+          ""
+        ],
+        [
+          "length_out_of_range|100770000|125819000|9b3a785b-31b7-4d5e-b544-836ac0750939|630d13a7-46d5-4135-9af5-9c102b730308",
+          ""
+        ],
+        [
+          "length_out_of_range|106770000|125819000|a671d146-9e4c-4987-bde8-7371eadfbe8c|569fb42a-4205-42e8-ac74-fdf007bebda4",
+          ""
+        ],
+        [
+          "length_out_of_range|107270000|125819000|785eb71c-3677-43be-96de-0f8b4cfdee7e|79c3286a-a0a7-4b24-98c7-958337ecc7ef",
+          ""
+        ],
+        [
+          "length_out_of_range|117270000|125819000|7a268d32-6ad3-44af-8bbb-7c0fc80efe85|b136de8d-2b4b-4ff2-9e62-0fa87d6c8b15",
+          ""
+        ],
+        [
+          "length_out_of_range|121770000|125819000|8d23d793-9f6f-4509-8037-b608c511c5bf|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
       "rule_severities": {
-        "annular_width": "ignore",
-        "clearance": "ignore",
-        "connection_width": "ignore",
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "error",
         "copper_edge_clearance": "error",
-        "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "copper_sliver": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
-        "drill_out_of_range": "ignore",
-        "duplicate_footprints": "warning",
-        "extra_footprint": "warning",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "error",
+        "extra_footprint": "error",
         "footprint": "error",
-        "footprint_filters_mismatch": "ignore",
-        "footprint_symbol_mismatch": "warning",
+        "footprint_filters_mismatch": "error",
+        "footprint_symbol_mismatch": "error",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "error",
+        "hole_clearance": "ignore",
         "hole_near_hole": "error",
         "hole_to_hole": "error",
-        "holes_co_located": "warning",
+        "holes_co_located": "error",
         "invalid_outline": "error",
-        "isolated_copper": "warning",
+        "isolated_copper": "error",
         "item_on_disabled_layer": "error",
         "items_not_allowed": "error",
         "length_out_of_range": "error",
@@ -97,13 +158,13 @@
         "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
-        "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
-        "missing_footprint": "warning",
-        "net_conflict": "warning",
-        "nonmirrored_text_on_back_layer": "warning",
+        "mirrored_text_on_front_layer": "ignore",
+        "missing_courtyard": "error",
+        "missing_footprint": "error",
+        "net_conflict": "error",
+        "nonmirrored_text_on_back_layer": "ignore",
         "npth_inside_courtyard": "ignore",
-        "padstack": "warning",
+        "padstack": "ignore",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
@@ -112,28 +173,29 @@
         "skew_out_of_range": "error",
         "solder_mask_bridge": "ignore",
         "starved_thermal": "error",
-        "text_height": "warning",
-        "text_thickness": "warning",
+        "text_height": "ignore",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "ignore",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
-        "track_dangling": "warning",
+        "track_dangling": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
         "unconnected_items": "error",
         "unresolved_variable": "error",
-        "via_dangling": "warning",
+        "via_dangling": "error",
         "zones_intersect": "error"
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.15,
-        "min_connection": 0.2,
+        "min_clearance": 0.1,
+        "min_connection": 0.1,
         "min_copper_edge_clearance": 0.0,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.15,
-        "min_hole_to_hole": 0.25,
+        "min_hole_to_hole": 0.2,
         "min_microvia_diameter": 0.0,
         "min_microvia_drill": 0.0,
         "min_resolved_spokes": 2,
@@ -141,8 +203,8 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.13,
-        "min_via_annular_width": 0.5,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.075,
         "min_via_diameter": 0.35,
         "solder_mask_clearance": 0.0,
         "solder_mask_min_width": 0.0,
@@ -202,28 +264,28 @@
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
-          "corner_radius_percentage": 100,
-          "corner_style": 1,
+          "corner_radius_percentage": 20,
+          "corner_style": 0,
           "max_amplitude": 1.0,
           "min_amplitude": 0.1,
-          "single_sided": false,
-          "spacing": 0.6
+          "single_sided": true,
+          "spacing": 1.0
         },
         "diff_pair_skew_defaults": {
-          "corner_radius_percentage": 100,
-          "corner_style": 1,
+          "corner_radius_percentage": 20,
+          "corner_style": 0,
           "max_amplitude": 1.0,
           "min_amplitude": 0.1,
-          "single_sided": false,
-          "spacing": 0.6
+          "single_sided": true,
+          "spacing": 1.0
         },
         "single_track_defaults": {
-          "corner_radius_percentage": 100,
-          "corner_style": 1,
+          "corner_radius_percentage": 20,
+          "corner_style": 0,
           "max_amplitude": 1.0,
           "min_amplitude": 0.1,
-          "single_sided": false,
-          "spacing": 0.6
+          "single_sided": true,
+          "spacing": 1.0
         }
       },
       "via_dimensions": [
@@ -232,8 +294,8 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.35,
-          "drill": 0.45
+          "diameter": 0.45,
+          "drill": 0.35
         }
       ],
       "zones_allow_external_fillets": false
@@ -475,18 +537,23 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_footprint_libs": [
+      "SBC",
+      "awg1000"
+    ],
+    "pinned_symbol_libs": [
+      "SBC"
+    ]
   },
   "meta": {
     "filename": "Baseboard.kicad_pro",
-    "version": 2
+    "version": 3
   },
   "net_settings": {
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.15,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.13,
@@ -498,7 +565,7 @@
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
-        "via_diameter": 0.5,
+        "via_diameter": 0.45,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -507,7 +574,433 @@
       "version": 4
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "/BASEBOARD/1_RX1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/1_RX1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_D_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_D_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_RX1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_RX1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_RX2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_RX2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_TX1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_TX1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_TX2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/2_TX2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/AP_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/AP_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/D1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/D1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/D_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/D_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/HC_N": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HC_P": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HEAC_N": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HEAC_P": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HTX0_N": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HTX0_P": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HTX1_N": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HTX1_P": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HTX2_N": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/HTX2_P": [
+        "HDMI_F"
+      ],
+      "/BASEBOARD/LED0": [
+        "S_50"
+      ],
+      "/BASEBOARD/LED1": [
+        "S_50"
+      ],
+      "/BASEBOARD/RX1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/RX1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/RX2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/RX2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/RXC1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/RXC1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/RXC_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/RXC_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/RX_C2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/RX_C2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/R_AP_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/R_AP_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/TX1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/TX1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/TX2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/TX2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/TXC1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/TXC1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/TXC2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/TXC2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/U1RX1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/U1RX1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2D_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2D_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2RX2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2RX2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2TX1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2TX1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2TX2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/U2TX2_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/_TXC1_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/_TXC1_P": [
+        "D_90"
+      ],
+      "/BASEBOARD/_TXC2_N": [
+        "D_90"
+      ],
+      "/BASEBOARD/_TXC2_P": [
+        "D_90"
+      ],
+      "DSI_CLK_N": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_CLK_P": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D0_N": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D0_P": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D1_N": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D1_P": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D2_N": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D2_P": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D3_N": [
+        "DSI",
+        "D_100"
+      ],
+      "DSI_D3_P": [
+        "DSI",
+        "D_100"
+      ],
+      "GBE0_MDI0_N": [
+        "D_100"
+      ],
+      "GBE0_MDI0_P": [
+        "D_100"
+      ],
+      "GBE0_MDI1_N": [
+        "D_100"
+      ],
+      "GBE0_MDI1_P": [
+        "D_100"
+      ],
+      "GBE0_MDI2_N": [
+        "D_100"
+      ],
+      "GBE0_MDI2_P": [
+        "D_100"
+      ],
+      "GBE0_MDI3_N": [
+        "D_100"
+      ],
+      "GBE0_MDI3_P": [
+        "D_100"
+      ],
+      "HDMI_AUX_N": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_AUX_P": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_REFCLK_N": [
+        "D_100"
+      ],
+      "HDMI_REFCLK_P": [
+        "D_100"
+      ],
+      "HDMI_TX0_N": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_TX0_P": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_TX1_N": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_TX1_P": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_TX2_N": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_TX2_P": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_TX3_N": [
+        "D_100",
+        "HDMI"
+      ],
+      "HDMI_TX3_P": [
+        "D_100",
+        "HDMI"
+      ],
+      "HOST_PCIE1_CLK_N": [
+        "D_100",
+        "PCIE1"
+      ],
+      "HOST_PCIE1_CLK_P": [
+        "D_100",
+        "PCIE1"
+      ],
+      "HOST_PCIE2_CLK_N": [
+        "D_100",
+        "PCIE2"
+      ],
+      "HOST_PCIE2_CLK_P": [
+        "D_100",
+        "PCIE2"
+      ],
+      "Net-(U4C-CH3_OUT+)": [
+        "D_90"
+      ],
+      "PCIE1_RXN": [
+        "D_85",
+        "PCIE1"
+      ],
+      "PCIE1_RXP": [
+        "D_85",
+        "PCIE1"
+      ],
+      "PCIE1_TXN": [
+        "D_85",
+        "PCIE1"
+      ],
+      "PCIE1_TXP": [
+        "D_85",
+        "PCIE1"
+      ],
+      "PCIE2_RXN": [
+        "D_85",
+        "PCIE2"
+      ],
+      "PCIE2_RXP": [
+        "D_85",
+        "PCIE2"
+      ],
+      "PCIE2_TXN": [
+        "D_85",
+        "PCIE2"
+      ],
+      "PCIE2_TXP": [
+        "D_85",
+        "PCIE2"
+      ],
+      "SD2_CLK": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_CMD": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_D0": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_D1": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_D2": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_D3": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_WP": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_nCD": [
+        "SD",
+        "S_50"
+      ],
+      "SD2_nRST": [
+        "SD",
+        "S_50"
+      ],
+      "USB1_DN": [
+        "D_90"
+      ],
+      "USB1_DP": [
+        "D_90"
+      ],
+      "USB1_RX_N": [
+        "D_90"
+      ],
+      "USB1_RX_P": [
+        "D_90"
+      ],
+      "USB1_TX_N": [
+        "D_90"
+      ],
+      "USB1_TX_P": [
+        "D_90"
+      ],
+      "USB2_DN": [
+        "D_90"
+      ],
+      "USB2_DP": [
+        "D_90"
+      ],
+      "USB2_RX_N": [
+        "D_90"
+      ],
+      "USB2_RX_P": [
+        "D_90"
+      ],
+      "USB2_TX_N": [
+        "D_90"
+      ],
+      "USB2_TX_P": [
+        "D_90"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -613,7 +1106,7 @@
       "version": 1
     },
     "net_format_name": "",
-    "page_layout_descr_file": "E:\\Personal\\Projects\\ANAS_METWALLY_CSH.kicad_wks",
+    "page_layout_descr_file": "kicad-embed://ANAS_METWALLY_CSH.kicad_wks",
     "plot_directory": "",
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,

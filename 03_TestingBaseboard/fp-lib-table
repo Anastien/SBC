@@ -1,4 +1,5 @@
 (fp_lib_table
   (version 7)
-  (lib (name "SBC")(type "KiCad")(uri "E:/Personal/Projects/SBC/02_ECAD/SBC.pretty")(options "")(descr ""))
+  (lib (name "SBC")(type "KiCad")(uri "E:/01_WORK/02_Projects/02-WIP/SBC/02_ECAD/SBC.pretty")(options "")(descr ""))
+  (lib (name "awg1000")(type "KiCad")(uri "E:/01_WORK/02_Projects/01-PLAN/AWG1000/hardware/01-ECAD/01-KiCAD Files/awg1000.pretty")(options "")(descr ""))
 )

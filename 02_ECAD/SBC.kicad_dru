@@ -111,6 +111,13 @@
 	(constraint length (max 41.5mm)(opt 41.45mm)(min 41.4mm))
 
 )
+
+(rule "RGMII_MD SKEW"
+	(condition "A.hasNetclass('RGMII_MD')")
+	(constraint length (max 48.5mm)(opt 48.3mm)(min 48.1mm))
+
+)
+
 #NAND
 (rule "NAND SKEW"
 	(condition "A.hasNetclass('SD1')")

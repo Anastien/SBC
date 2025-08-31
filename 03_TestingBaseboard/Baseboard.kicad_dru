@@ -1,0 +1,113 @@
+(version 1)
+# Diff pairs Routing Rules
+#  D85
+
+(rule "D85 T "
+	(constraint diff_pair_gap (opt 0.25mm))
+	(constraint track_width	  (opt 0.13mm))
+
+	(condition "A.hasNetclass('D_85')&& A.existsOnLayer('T')")
+)
+
+(rule "D85 B "
+	(constraint diff_pair_gap (opt 0.25mm))
+	(constraint track_width	  (opt 0.13mm))
+
+	(condition "A.hasNetclass('D_85')&& A.existsOnLayer('B')")
+)
+
+
+
+#  D90
+
+(rule "D90 T "
+	(constraint diff_pair_gap (opt 0.25mm))
+	(constraint track_width	  (opt 0.17mm))
+
+	(condition "A.hasNetclass('D_90')&& A.existsOnLayer('T')")
+)
+
+(rule "D90 B "
+	(constraint diff_pair_gap (opt 0.25mm))
+	(constraint track_width	  (opt 0.17mm))
+
+	(condition "A.hasNetclass('D_90')&& A.existsOnLayer('B')")
+)
+
+
+# D100
+
+(rule "D100 T"
+	(constraint diff_pair_gap (opt 0.25mm))
+	(constraint track_width	  (opt 0.13mm))
+	(condition "A.hasNetclass('D_100') && A.existsOnLayer('T')")
+)
+
+(rule "D100 B"
+	(constraint diff_pair_gap (opt 0.25mm))
+	(constraint track_width	  (opt 0.13mm))
+	(condition "A.hasNetclass('D_100') && A.existsOnLayer('B')")
+)
+
+
+
+
+
+# Single Ended Routing Rules
+#S_50
+#Layer T
+(rule "T S50"
+	(constraint track_width (opt 0.15mm)  )
+	(condition "A.hasNetclass('S_50') && A.existsOnLayer('T')")
+)
+
+(rule "B S50"
+	(constraint track_width (opt 0.15mm)  )
+	(condition "A.hasNetclass('S_50') && A.existsOnLayer('B')")
+)
+#inter pair skews
+
+(rule "D90 SKEW"
+	(condition "A.hasNetclass('D_90')")
+	(constraint skew (max 0.11mm)(opt 0mm) (within_diff_pairs))
+)
+
+(rule "D100 SKEW"
+	(condition "A.hasNetclass('D_100')")
+	(constraint skew (max 0.11mm)(opt 0mm) (within_diff_pairs))
+)
+
+(rule "D85 SKEW"
+	(condition "A.hasNetclass('D_85')")
+	(constraint skew (max 0.11mm)(opt 0mm) (within_diff_pairs)  )
+)
+
+
+#SD
+(rule "SD SKEW"
+	(condition "A.hasNetclass('SD')")
+	(constraint length (max 29.85mm)(opt 29.8mm)(min 29.75mm))
+)
+#HDMI
+(rule "HDMI SKEW"
+
+	(constraint length (min 67.75mm)(opt 67.8mm)(max 67.85mm))
+	(condition "A.hasNetclass('HDMI')")
+)
+
+(rule "HDMI_F SKEW"
+
+	(constraint length (min 4.225mm)(opt 4.23mm)(max 4.235mm))
+	(condition "A.hasNetclass('HDMI_F')")
+)
+(rule "DSI SKEW"
+	(condition "A.hasNetclass('DSI')")
+	(constraint length (max 55.16mm)(opt 55.1mm)(min 55.05mm))
+)
+(rule "PCIE1 SKEW"
+	(condition "A.hasNetclass('PCIE1')")
+	(constraint length (max 14.9mm)(opt 14.85mm)(min 14.8mm))
+)(rule "PCIE2 SKEW"
+	(condition "A.hasNetclass('PCIE2')")
+	(constraint length (max 10.7mm)(opt 10.65mm)(min 10.6mm))
+)

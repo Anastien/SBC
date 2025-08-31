@@ -692,7 +692,7 @@
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
-        "schematic_color": "rgb(255, 0, 255)"
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
         "name": "HDMI_HS",

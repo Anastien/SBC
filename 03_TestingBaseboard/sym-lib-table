@@ -1,4 +1,4 @@
 (sym_lib_table
   (version 7)
-  (lib (name "SBC")(type "KiCad")(uri "E:/Personal/Projects/SBC/02_ECAD/SBC.kicad_sym")(options "")(descr ""))
+  (lib (name "SBC")(type "KiCad")(uri "E:/01_WORK/02_Projects/02-WIP/SBC/02_ECAD/SBC.kicad_sym")(options "")(descr ""))
 )

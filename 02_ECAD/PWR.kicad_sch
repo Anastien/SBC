@@ -10999,16 +10999,6 @@
 		)
 		(uuid "256f676e-aafd-4d85-b19b-7f59eafdc6a3")
 	)
-	(text "wrong pn size"
-		(exclude_from_sim no)
-		(at 187.96 50.8 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-		)
-		(uuid "2640cbfc-50e5-4f53-b7d9-aabca809bed2")
-	)
 	(text "*0.9V/0.25A"
 		(exclude_from_sim no)
 		(at 346.71 160.02 0)
@@ -21243,6 +21233,7 @@
 					(color 0 0 255 1)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -27358,6 +27349,7 @@
 					(color 0 0 255 1)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -29086,6 +29078,7 @@
 					(color 0 0 255 1)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -35907,6 +35900,7 @@
 					(color 0 0 255 1)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(pin "1"
