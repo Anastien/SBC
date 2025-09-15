@@ -142966,6 +142966,16 @@
 		)
 		(uuid "7d0a93de-2114-4fd6-a6ab-64f7b50e751f")
 	)
+	(text "Pin Delay in ps."
+		(exclude_from_sim no)
+		(at 16.002 135.89 0)
+		(effects
+			(font
+				(size 0.508 0.508)
+			)
+		)
+		(uuid "85204be2-d0fd-47ad-adbe-ca0f41a65547")
+	)
 	(text "Z PCIe TX/RX -> 85 Ohms, Z PCIe Clk -> 100 Ohms."
 		(exclude_from_sim no)
 		(at 107.95 166.37 90)
@@ -143093,10 +143103,10 @@
 		)
 		(uuid "f9ca6c7f-e3dd-4c13-a226-1070aee99fbd")
 	)
-	(text_box "36.5ps"
+	(text_box "36.5"
 		(exclude_from_sim no)
-		(at 92.075 160.02 0)
-		(size 5.08 1.27)
+		(at 92.964 160.02 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143114,10 +143124,10 @@
 		)
 		(uuid "0e04bdb5-e634-408e-94ea-a399f957db53")
 	)
-	(text_box "48.2ps"
+	(text_box "65.9"
 		(exclude_from_sim no)
-		(at 14.605 136.525 0)
-		(size 5.08 1.27)
+		(at 16.764 136.525 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143158,10 +143168,10 @@
 		)
 		(uuid "14350fae-97b4-456a-8fc1-a6f52cd3423e")
 	)
-	(text_box "48.6ps"
+	(text_box "68"
 		(exclude_from_sim no)
-		(at 13.97 210.185 0)
-		(size 5.08 1.27)
+		(at 16.51 210.185 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143179,10 +143189,10 @@
 		)
 		(uuid "14d3ac71-2f7f-4ea3-b5d5-0106ea02e574")
 	)
-	(text_box "63.7ps"
+	(text_box "63.7"
 		(exclude_from_sim no)
-		(at 86.36 191.77 0)
-		(size 5.08 1.27)
+		(at 89.408 193.04 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143200,10 +143210,10 @@
 		)
 		(uuid "156d638f-3411-4c41-9068-a458508a9e91")
 	)
-	(text_box "50.5ps"
+	(text_box "71.41"
 		(exclude_from_sim no)
-		(at 12.065 182.245 0)
-		(size 5.08 1.27)
+		(at 14.732 182.245 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143221,10 +143231,10 @@
 		)
 		(uuid "17de8a2f-3a18-4ccd-ae28-5477a57a6215")
 	)
-	(text_box "54.5ps"
+	(text_box "75.9"
 		(exclude_from_sim no)
-		(at 13.97 205.105 0)
-		(size 5.08 1.27)
+		(at 16.51 205.105 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143242,10 +143252,10 @@
 		)
 		(uuid "1a3355aa-3547-4a00-8640-d09c3100a206")
 	)
-	(text_box "54.2ps"
+	(text_box "72.8"
 		(exclude_from_sim no)
-		(at 13.97 207.645 0)
-		(size 5.08 1.27)
+		(at 16.51 207.645 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143307,10 +143317,10 @@
 		)
 		(uuid "255887f9-c9bf-4ab5-a224-b5af3c465aaa")
 	)
-	(text_box "58.6ps"
+	(text_box "50.6"
 		(exclude_from_sim no)
-		(at 13.97 215.265 0)
-		(size 5.08 1.27)
+		(at 16.51 215.265 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143328,10 +143338,10 @@
 		)
 		(uuid "28517d55-cc6d-45c5-89db-294a5a407361")
 	)
-	(text_box "37.8ps"
+	(text_box "45.29"
 		(exclude_from_sim no)
-		(at 12.065 189.865 0)
-		(size 5.08 1.27)
+		(at 14.732 189.865 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143349,10 +143359,10 @@
 		)
 		(uuid "2ac88d57-3017-4f8a-aefd-fd92017546ba")
 	)
-	(text_box "57.3ps"
+	(text_box "67.8"
 		(exclude_from_sim no)
-		(at 13.97 177.165 0)
-		(size 5.08 1.27)
+		(at 16.51 177.165 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143392,10 +143402,10 @@
 		)
 		(uuid "318c931d-7807-4ec0-8335-f7b9007738cb")
 	)
-	(text_box "52.6ps"
+	(text_box "52.6"
 		(exclude_from_sim no)
-		(at 96.52 132.715 0)
-		(size 5.08 1.27)
+		(at 95.504 133.35 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143413,10 +143423,10 @@
 		)
 		(uuid "32d6b427-4166-4299-8a28-456694b41834")
 	)
-	(text_box "55.5ps"
+	(text_box "55.5"
 		(exclude_from_sim no)
-		(at 91.44 217.17 0)
-		(size 5.08 1.27)
+		(at 93.218 217.17 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143434,10 +143444,10 @@
 		)
 		(uuid "3724c0ae-ef43-43a8-87f9-8a3f47b2c842")
 	)
-	(text_box "33.5ps"
+	(text_box "44.9"
 		(exclude_from_sim no)
-		(at 13.97 167.005 0)
-		(size 5.08 1.27)
+		(at 16.51 167.005 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143477,10 +143487,10 @@
 		)
 		(uuid "449f1f95-0548-4526-878e-50acde9bec29")
 	)
-	(text_box "47.9ps"
+	(text_box "62.1"
 		(exclude_from_sim no)
-		(at 14.605 144.145 0)
-		(size 5.08 1.27)
+		(at 16.764 144.145 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143498,10 +143508,10 @@
 		)
 		(uuid "4b3e1e5a-6e27-41e7-82ef-3123482dd9a8")
 	)
-	(text_box "50.9ps"
+	(text_box "71.4"
 		(exclude_from_sim no)
-		(at 13.97 197.485 0)
-		(size 5.08 1.27)
+		(at 16.51 197.485 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143519,31 +143529,10 @@
 		)
 		(uuid "54729fc8-6328-4439-bc30-fe88fc71ee80")
 	)
-	(text_box "47.5ps"
+	(text_box "51.56"
 		(exclude_from_sim no)
-		(at 13.97 238.125 0)
-		(size 5.08 1.27)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 132 132 132 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 0.508 0.508)
-				(color 0 194 0 0.8)
-			)
-		)
-		(uuid "5604cd5e-a6b9-4baa-80af-72c74a79c95a")
-	)
-	(text_box "48.8ps"
-		(exclude_from_sim no)
-		(at 12.065 248.285 0)
-		(size 5.08 1.27)
+		(at 14.732 248.285 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143561,10 +143550,10 @@
 		)
 		(uuid "564bc8e2-a509-4dd2-b6cc-31aa0177eae2")
 	)
-	(text_box "39.5ps"
+	(text_box "43.5"
 		(exclude_from_sim no)
-		(at 13.97 164.465 0)
-		(size 5.08 1.27)
+		(at 16.51 164.465 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143582,10 +143571,10 @@
 		)
 		(uuid "5ac42c87-80f7-48de-86a5-b83b21be8d66")
 	)
-	(text_box "43.2ps"
+	(text_box "65.7"
 		(exclude_from_sim no)
-		(at 13.97 202.565 0)
-		(size 5.08 1.27)
+		(at 16.51 202.565 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143603,10 +143592,10 @@
 		)
 		(uuid "5b4e0dfb-4639-4452-bc9c-3a89b5c37582")
 	)
-	(text_box "49.8ps"
+	(text_box "49.8"
 		(exclude_from_sim no)
-		(at 81.28 132.715 0)
-		(size 5.08 1.27)
+		(at 86.36 133.35 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143624,10 +143613,10 @@
 		)
 		(uuid "5dc14c6e-8793-4820-bf58-8ef25bd81337")
 	)
-	(text_box "36ps"
+	(text_box "71.65"
 		(exclude_from_sim no)
-		(at 12.065 240.665 0)
-		(size 5.08 1.27)
+		(at 14.732 240.665 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143645,10 +143634,10 @@
 		)
 		(uuid "5edadee3-4feb-4239-919d-0bf65c068d70")
 	)
-	(text_box "51ps"
+	(text_box "51"
 		(exclude_from_sim no)
-		(at 92.075 152.4 0)
-		(size 5.08 1.27)
+		(at 93.218 152.4 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143666,10 +143655,10 @@
 		)
 		(uuid "60f58958-9fa2-455d-9ff4-cd99a08019d0")
 	)
-	(text_box "62.3ps"
+	(text_box "40.4"
 		(exclude_from_sim no)
-		(at 13.97 174.625 0)
-		(size 5.08 1.27)
+		(at 16.51 174.625 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143687,10 +143676,10 @@
 		)
 		(uuid "62abc8ba-0462-4bc5-93af-0d25aebb82c1")
 	)
-	(text_box "60.9ps"
+	(text_box "56.3"
 		(exclude_from_sim no)
-		(at 14.605 141.605 0)
-		(size 5.08 1.27)
+		(at 16.764 141.605 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143708,10 +143697,10 @@
 		)
 		(uuid "66b23358-3d64-4a50-b5ef-51f9df8bb5fe")
 	)
-	(text_box "54.7ps"
+	(text_box "45.7"
 		(exclude_from_sim no)
-		(at 13.97 227.965 0)
-		(size 5.08 1.27)
+		(at 16.51 227.965 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143729,10 +143718,10 @@
 		)
 		(uuid "6708a369-4f5d-4298-b2bf-21b963183647")
 	)
-	(text_box "56.2ps"
+	(text_box "72.8"
 		(exclude_from_sim no)
-		(at 14.605 149.225 0)
-		(size 5.08 1.27)
+		(at 16.764 149.225 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143750,10 +143739,10 @@
 		)
 		(uuid "68ff5412-18f2-481f-b90c-4d38a4f41686")
 	)
-	(text_box "47.8ps"
+	(text_box "47.8"
 		(exclude_from_sim no)
-		(at 92.075 158.75 0)
-		(size 5.08 1.27)
+		(at 92.964 158.75 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143771,10 +143760,10 @@
 		)
 		(uuid "6bfbad8d-3a4e-4fb0-bf6e-3fef13897f22")
 	)
-	(text_box "44.5ps"
+	(text_box "66.5"
 		(exclude_from_sim no)
-		(at 13.97 212.725 0)
-		(size 5.08 1.27)
+		(at 16.51 212.725 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143792,10 +143781,10 @@
 		)
 		(uuid "73067f16-fab5-4846-ba72-52db45c131a8")
 	)
-	(text_box "46.9ps"
+	(text_box "67"
 		(exclude_from_sim no)
-		(at 13.97 200.025 0)
-		(size 5.08 1.27)
+		(at 16.51 200.025 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143833,10 +143822,10 @@
 		)
 		(uuid "79965c38-a905-4b6a-8256-f86dd3863ab8")
 	)
-	(text_box "58.6ps"
+	(text_box "58.6"
 		(exclude_from_sim no)
-		(at 81.28 133.985 0)
-		(size 5.08 1.27)
+		(at 86.36 134.62 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143854,10 +143843,10 @@
 		)
 		(uuid "79f2319b-0f10-4aba-91b2-6e9f3b329fc2")
 	)
-	(text_box "53.4ps"
+	(text_box "53.4"
 		(exclude_from_sim no)
-		(at 91.44 210.82 0)
-		(size 5.08 1.27)
+		(at 93.218 210.82 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143875,10 +143864,10 @@
 		)
 		(uuid "7c439148-0ce1-405d-87c4-d1356ad6441e")
 	)
-	(text_box "42.7ps"
+	(text_box "42.7"
 		(exclude_from_sim no)
-		(at 92.075 167.64 0)
-		(size 5.08 1.27)
+		(at 92.71 167.64 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143896,10 +143885,10 @@
 		)
 		(uuid "7d032c6e-2f82-402e-bd87-2407bfda1b62")
 	)
-	(text_box "48.2ps"
+	(text_box "50.3"
 		(exclude_from_sim no)
-		(at 12.065 245.745 0)
-		(size 5.08 1.27)
+		(at 14.732 245.745 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143917,10 +143906,10 @@
 		)
 		(uuid "7d38e98b-672c-4879-bada-f8f71aa78382")
 	)
-	(text_box "49.1ps"
+	(text_box "43.4"
 		(exclude_from_sim no)
-		(at 13.97 179.705 0)
-		(size 5.08 1.27)
+		(at 16.51 179.705 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143938,10 +143927,10 @@
 		)
 		(uuid "7e3b878f-cd02-4eb2-bf7b-ce5d1b928d5a")
 	)
-	(text_box "51.7ps"
+	(text_box "74.3"
 		(exclude_from_sim no)
-		(at 14.605 146.685 0)
-		(size 5.08 1.27)
+		(at 16.764 146.685 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143959,10 +143948,10 @@
 		)
 		(uuid "7e934af5-e773-465e-8f74-3818055973fc")
 	)
-	(text_box "49.8ps"
+	(text_box "60.5"
 		(exclude_from_sim no)
-		(at 13.97 194.945 0)
-		(size 5.08 1.27)
+		(at 16.51 194.945 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -143980,10 +143969,10 @@
 		)
 		(uuid "81c5e48c-6163-4c66-a9c2-0c33029b56f2")
 	)
-	(text_box "47.6ps"
+	(text_box "47.6"
 		(exclude_from_sim no)
-		(at 81.28 190.5 0)
-		(size 5.08 1.27)
+		(at 86.36 191.77 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144001,10 +143990,10 @@
 		)
 		(uuid "834e277b-4b49-4749-a37b-6e1c0271ae87")
 	)
-	(text_box "58.1ps"
+	(text_box "58.1"
 		(exclude_from_sim no)
-		(at 81.28 191.77 0)
-		(size 5.08 1.27)
+		(at 86.36 193.04 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144044,10 +144033,10 @@
 		)
 		(uuid "8edee82d-51d9-43fc-8de7-a03ae48e4ed8")
 	)
-	(text_box "53.8ps"
+	(text_box "28.3"
 		(exclude_from_sim no)
-		(at 13.97 233.045 0)
-		(size 5.08 1.27)
+		(at 16.51 233.045 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144065,10 +144054,10 @@
 		)
 		(uuid "9313a6bc-68db-4e07-abba-cca6187e487c")
 	)
-	(text_box "58.2ps"
+	(text_box "48.3"
 		(exclude_from_sim no)
-		(at 13.97 217.805 0)
-		(size 5.08 1.27)
+		(at 16.51 217.805 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144086,10 +144075,10 @@
 		)
 		(uuid "98596b15-0861-4747-b330-6b2ba1d00704")
 	)
-	(text_box "44.1ps"
+	(text_box "44.1"
 		(exclude_from_sim no)
-		(at 91.44 218.44 0)
-		(size 5.08 1.27)
+		(at 93.218 218.44 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144107,10 +144096,10 @@
 		)
 		(uuid "a1ac1468-4eaa-4bd3-bf0a-044b61ec8aa5")
 	)
-	(text_box "62.8ps"
+	(text_box "65.7"
 		(exclude_from_sim no)
-		(at 14.605 151.765 0)
-		(size 5.08 1.27)
+		(at 16.764 151.765 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144128,10 +144117,10 @@
 		)
 		(uuid "a25c0707-8f23-4b91-a31d-4e6568c4bbb6")
 	)
-	(text_box "62.4ps"
+	(text_box "65.4"
 		(exclude_from_sim no)
-		(at 14.605 154.305 0)
-		(size 5.08 1.27)
+		(at 16.764 154.305 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144149,10 +144138,10 @@
 		)
 		(uuid "a3c7f153-db8c-4cad-93d8-b7390c0613e9")
 	)
-	(text_box "51.1ps"
+	(text_box "51.1"
 		(exclude_from_sim no)
-		(at 91.44 190.5 0)
-		(size 5.08 1.27)
+		(at 92.456 191.77 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144170,10 +144159,10 @@
 		)
 		(uuid "a5d698a1-20c0-4af1-a2ac-255caa8a8a81")
 	)
-	(text_box "47.4ps"
+	(text_box "47.4"
 		(exclude_from_sim no)
-		(at 92.075 166.37 0)
-		(size 5.08 1.27)
+		(at 92.71 166.37 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144191,10 +144180,10 @@
 		)
 		(uuid "a627345a-7534-4065-83f6-8182cce95c7b")
 	)
-	(text_box "44ps"
+	(text_box "44"
 		(exclude_from_sim no)
-		(at 91.44 232.41 0)
-		(size 5.08 1.27)
+		(at 93.472 232.41 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144212,10 +144201,10 @@
 		)
 		(uuid "ad5ef754-a42d-4bb6-b9a6-f7dc8ddab047")
 	)
-	(text_box "45.6ps"
+	(text_box "58.9"
 		(exclude_from_sim no)
-		(at 13.97 220.345 0)
-		(size 5.08 1.27)
+		(at 16.51 220.345 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144233,10 +144222,10 @@
 		)
 		(uuid "b16f215b-0a89-4f3a-97a9-0dbb0125d012")
 	)
-	(text_box "44.8ps"
+	(text_box "38.5"
 		(exclude_from_sim no)
-		(at 13.97 222.885 0)
-		(size 5.08 1.27)
+		(at 16.51 222.885 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144254,10 +144243,10 @@
 		)
 		(uuid "b5fa517e-bedf-4851-a7f1-c84ed8aeefe3")
 	)
-	(text_box "44.5ps"
+	(text_box "44.5"
 		(exclude_from_sim no)
-		(at 91.44 224.79 0)
-		(size 5.08 1.27)
+		(at 93.472 224.79 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144275,10 +144264,10 @@
 		)
 		(uuid "b823905d-db84-4088-844c-6cf71a7364f4")
 	)
-	(text_box "43.1ps"
+	(text_box "68.1"
 		(exclude_from_sim no)
-		(at 13.97 235.585 0)
-		(size 5.08 1.27)
+		(at 16.51 235.585 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144296,10 +144285,10 @@
 		)
 		(uuid "bb1a2b2a-2a43-47fe-bfa0-091e6cca56a7")
 	)
-	(text_box "49.2ps"
+	(text_box "37.2"
 		(exclude_from_sim no)
-		(at 13.97 225.425 0)
-		(size 5.08 1.27)
+		(at 16.51 225.425 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144360,10 +144349,10 @@
 		)
 		(uuid "c01a11d2-6cd2-453f-a11d-fb3977dc7556")
 	)
-	(text_box "58.2ps"
+	(text_box "56.2"
 		(exclude_from_sim no)
-		(at 86.36 133.985 0)
-		(size 5.08 1.27)
+		(at 89.408 134.62 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144403,10 +144392,10 @@
 		)
 		(uuid "c23ecd67-c1c1-4bcd-8d43-3df583b27873")
 	)
-	(text_box "43.5ps"
+	(text_box "44.2"
 		(exclude_from_sim no)
-		(at 13.97 156.845 0)
-		(size 5.08 1.27)
+		(at 16.764 156.845 0)
+		(size 2.794 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144424,10 +144413,10 @@
 		)
 		(uuid "d10ec0ca-ba72-432a-a60c-0f13f03eac7c")
 	)
-	(text_box "54.4ps"
+	(text_box "35.3"
 		(exclude_from_sim no)
-		(at 13.97 172.085 0)
-		(size 5.08 1.27)
+		(at 16.51 172.085 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144467,10 +144456,10 @@
 		)
 		(uuid "d4ec200e-b08b-4f72-ab1f-f08040b9c4d1")
 	)
-	(text_box "73.5ps"
+	(text_box "73.5"
 		(exclude_from_sim no)
-		(at 86.36 132.715 0)
-		(size 5.08 1.27)
+		(at 89.408 133.35 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144488,10 +144477,10 @@
 		)
 		(uuid "d50631d8-344b-402c-ae7e-d35b93d675ae")
 	)
-	(text_box "44.2ps"
+	(text_box "53.8"
 		(exclude_from_sim no)
-		(at 13.97 161.925 0)
-		(size 5.08 1.27)
+		(at 16.51 161.798 0)
+		(size 2.794 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144509,10 +144498,10 @@
 		)
 		(uuid "d57b4872-a0a3-4ec7-a6f3-9dcbe387b76d")
 	)
-	(text_box "40.9ps"
+	(text_box "40.9"
 		(exclude_from_sim no)
-		(at 91.44 226.06 0)
-		(size 5.08 1.27)
+		(at 93.472 226.06 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144530,10 +144519,10 @@
 		)
 		(uuid "d73840aa-6880-41a6-9951-4aba13616350")
 	)
-	(text_box "45ps"
+	(text_box "32.2"
 		(exclude_from_sim no)
-		(at 13.97 230.505 0)
-		(size 5.08 1.27)
+		(at 16.51 230.505 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144551,10 +144540,10 @@
 		)
 		(uuid "d7ba1671-91da-4627-a431-70a9051a5d1e")
 	)
-	(text_box "49.2ps"
+	(text_box "49.2"
 		(exclude_from_sim no)
-		(at 96.52 190.5 0)
-		(size 5.08 1.27)
+		(at 95.504 191.77 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144572,10 +144561,10 @@
 		)
 		(uuid "dfe29c48-44e6-4d7a-873c-b764b7c18925")
 	)
-	(text_box "50.2ps"
+	(text_box "50.2"
 		(exclude_from_sim no)
-		(at 86.36 190.5 0)
-		(size 5.08 1.27)
+		(at 89.408 191.77 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144593,10 +144582,10 @@
 		)
 		(uuid "e050ee8d-ae35-4601-8560-6533ff3c590b")
 	)
-	(text_box "51.2ps"
+	(text_box "51.2"
 		(exclude_from_sim no)
-		(at 91.44 132.715 0)
-		(size 5.08 1.27)
+		(at 92.456 133.35 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144614,10 +144603,10 @@
 		)
 		(uuid "e2d55cea-88dd-4c6a-8a89-99d661d402c6")
 	)
-	(text_box "39.5ps"
+	(text_box "45.18"
 		(exclude_from_sim no)
-		(at 12.065 187.325 0)
-		(size 5.08 1.27)
+		(at 14.732 187.325 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144635,10 +144624,10 @@
 		)
 		(uuid "e7d01411-8181-45d2-8a5f-188b7aa75100")
 	)
-	(text_box "38.4ps"
+	(text_box "68.78"
 		(exclude_from_sim no)
-		(at 12.065 243.205 0)
-		(size 5.08 1.27)
+		(at 14.732 243.205 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144656,10 +144645,10 @@
 		)
 		(uuid "ec09dc41-b1d7-4893-8de6-856ef536214b")
 	)
-	(text_box "50.1ps"
+	(text_box "74.2"
 		(exclude_from_sim no)
-		(at 14.605 139.065 0)
-		(size 5.08 1.27)
+		(at 16.764 139.065 0)
+		(size 2.921 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144677,10 +144666,10 @@
 		)
 		(uuid "ecb46bd7-8ae3-4a7b-8859-35306d0c46a2")
 	)
-	(text_box "48.3ps"
+	(text_box "46.5"
 		(exclude_from_sim no)
-		(at 13.97 159.385 0)
-		(size 5.08 1.27)
+		(at 16.51 159.385 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144698,10 +144687,10 @@
 		)
 		(uuid "f64857a7-2583-4e5b-9617-5169610a2df4")
 	)
-	(text_box "41.5ps"
+	(text_box "41.5"
 		(exclude_from_sim no)
-		(at 92.075 173.99 0)
-		(size 5.08 1.27)
+		(at 92.964 173.99 0)
+		(size 3.048 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144718,6 +144707,27 @@
 			)
 		)
 		(uuid "f672612a-c7b4-49f5-a3d2-74c5a11ca778")
+	)
+	(text_box "29.9"
+		(exclude_from_sim no)
+		(at 96.266 248.92 0)
+		(size 2.794 1.27)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.508 0.508)
+				(color 0 194 0 0.8)
+			)
+		)
+		(uuid "fa090405-2015-4b0e-91b8-107835897838")
 	)
 	(text_box "ESD protection should be implemented at the connector pins. Choose a low capacitance device recommended for high-speed interfaces."
 		(exclude_from_sim no)
@@ -144741,10 +144751,10 @@
 		)
 		(uuid "fa1fb32d-964b-4389-aeb6-305b34270893")
 	)
-	(text_box "50.9ps"
+	(text_box "70.46"
 		(exclude_from_sim no)
-		(at 12.065 184.785 0)
-		(size 5.08 1.27)
+		(at 14.732 184.785 0)
+		(size 2.413 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144762,10 +144772,10 @@
 		)
 		(uuid "fd41b3ac-12c7-42ac-9c43-52e8d43260e8")
 	)
-	(text_box "42.6ps"
+	(text_box "45"
 		(exclude_from_sim no)
-		(at 13.97 169.545 0)
-		(size 5.08 1.27)
+		(at 16.51 169.545 0)
+		(size 2.54 1.27)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -144782,6 +144792,27 @@
 			)
 		)
 		(uuid "fd7705bf-4aad-4050-bdcc-715128cd4714")
+	)
+	(text_box "44.9"
+		(exclude_from_sim no)
+		(at 16.51 238.252 0)
+		(size 2.54 1.27)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.508 0.508)
+				(color 0 194 0 0.8)
+			)
+		)
+		(uuid "febe93ed-1690-45d3-9c00-9a8a779a07db")
 	)
 	(junction
 		(at 50.8 83.82)
@@ -158541,6 +158572,16 @@
 		)
 		(uuid "c0e70ee9-f4b2-4144-a425-9dc74d1e500e")
 	)
+	(polyline
+		(pts
+			(xy 16.002 136.144) (xy 16.764 136.906)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c11b82b2-926c-4d35-b1e0-e7816433ea82")
+	)
 	(wire
 		(pts
 			(xy 335.28 212.09) (xy 332.74 212.09)
@@ -166857,6 +166898,21 @@
 	(rule_area
 		(polyline
 			(pts
+				(xy 341.63 193.04) (xy 351.79 193.04) (xy 351.79 214.63) (xy 341.63 214.63)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid df829c69-1237-4c79-ab26-6c0f2f9db477)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
 				(xy 270.51 190.5) (xy 270.51 236.22) (xy 273.05 236.22) (xy 273.05 190.5)
 			)
 			(stroke
@@ -167079,6 +167135,30 @@
 			(effects
 				(font
 					(size 0.2032 0.2032)
+					(color 255 0 255 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 341.63 214.63 90)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d1c5059-e116-42f7-aece-aac66213b06e")
+		(property "Netclass" "S_50"
+			(at 340.36 215.138 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.254 0.254)
 					(color 255 0 255 1)
 				)
 				(justify left)

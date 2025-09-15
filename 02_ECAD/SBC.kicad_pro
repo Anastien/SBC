@@ -106,6 +106,54 @@
           ""
         ],
         [
+          "length_out_of_range|101168829|124527162|0e17fc3b-89fe-4e43-9d7d-6602221c8ee3|f86da117-80a4-4ac7-bf2c-e284043e9fae",
+          ""
+        ],
+        [
+          "length_out_of_range|101676829|124019163|f0c31913-f212-4152-a4e4-4c52e6904ce1|f064fd4c-a05c-4241-bf58-23abd20f6018",
+          ""
+        ],
+        [
+          "length_out_of_range|102568155|123843688|979fd7cc-b357-4301-8663-8937f1e26ec7|5278c4d4-9825-4a5e-9bb8-a62eb8067993",
+          ""
+        ],
+        [
+          "length_out_of_range|103071049|123340794|fd619f7e-7e02-4a03-850a-8656fa6b55c4|6ca5782f-da6d-41ef-8be3-20d4a69a426b",
+          ""
+        ],
+        [
+          "length_out_of_range|104070481|123930000|0a48d2ec-59f3-4578-bb02-4acb226b7931|1bd0014e-016a-415a-8d7a-fb85100eabbd",
+          ""
+        ],
+        [
+          "length_out_of_range|104765481|123930000|ca5be15b-6195-4bd5-8c05-7a006c415207|438db456-62a2-4675-b038-f4188695d237",
+          ""
+        ],
+        [
+          "length_out_of_range|106065481|123635014|875657ff-ddf7-4e2b-9b08-bf3117c5aabc|1da50f6f-e0b4-413c-b4ad-28f13443fc33",
+          ""
+        ],
+        [
+          "length_out_of_range|106765481|123635014|12ef9772-a401-4c80-8ac1-ee61b2d6ad7d|9a43e592-b31c-4df5-95ca-148a84ef6910",
+          ""
+        ],
+        [
+          "length_out_of_range|107570481|123735014|b9ec94a7-e7c8-44f2-89b0-0251e14fc0d8|de507ce8-d76f-4d15-a80d-cc2435e9dbf9",
+          ""
+        ],
+        [
+          "length_out_of_range|108265481|123735014|6c54f959-49b4-47a5-8e33-449ade112ef7|47c36cba-6864-452c-bbcb-76336968b5d4",
+          ""
+        ],
+        [
+          "length_out_of_range|109065481|123635014|12049fe1-c92f-453d-b7b9-226ccb076fc6|ce17d854-c420-43a2-8b4d-659f6fbcdc24",
+          ""
+        ],
+        [
+          "length_out_of_range|109765481|123635014|c956f2d1-1e71-4bf0-ab0b-478729211eec|68bc73a7-cfe7-4085-a683-8b65a6f0c2d3",
+          ""
+        ],
+        [
           "solder_mask_bridge|132790481|125320014|e23e281c-9862-494b-b9aa-4b402a91347d|f9d02922-40e7-4c9b-81f8-a1912247adbc",
           ""
         ],
@@ -599,6 +647,7 @@
       "single_global_label": "ignore",
       "unannotated": "ignore",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "ignore",
       "wire_dangling": "error"
@@ -788,16 +837,16 @@
         ""
       ],
       "/MPU/25MHZ_I": [
-        ""
+        "S_50"
       ],
       "/MPU/25MHZ_O": [
-        ""
+        "S_50"
       ],
       "/MPU/27MHZ_I": [
-        ""
+        "S_50"
       ],
       "/MPU/27MHZ_O": [
-        ""
+        "S_50"
       ],
       "/MPU/H0_N": [
         "D_100"
@@ -884,10 +933,10 @@
         "HDMI_HS"
       ],
       "/MPU/RTC_CLK": [
-        ""
+        "S_50"
       ],
       "/MPU/RTC_nRST": [
-        ""
+        "S_50"
       ],
       "/MPU/R_GND": [
         ""
@@ -1302,9 +1351,11 @@
         "S_50"
       ],
       "ENET_MDC": [
+        "RGMII_MD",
         "S_50"
       ],
       "ENET_MDIO": [
+        "RGMII_MD",
         "S_50"
       ],
       "ENET_NRST": [

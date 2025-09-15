@@ -10151,8 +10151,8 @@
 	)
 	(text_box "Dual-Channel, Dual-Rank"
 		(exclude_from_sim no)
-		(at 47.498 14.478 0)
-		(size 31.242 5.334)
+		(at 38.1 12.7 0)
+		(size 22.86 2.54)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -10165,7 +10165,6 @@
 			(font
 				(size 1.016 1.016)
 			)
-			(justify left top)
 		)
 		(uuid "bf4009ba-eaba-45e4-ab69-cc1f772640b1")
 	)
@@ -10213,7 +10212,7 @@
 		)
 		(uuid "c8de70f8-c43d-40b1-953c-4e6923e5f638")
 	)
-	(text_box "DELAY TUNING METHOD REMARK.\nkicad only work with length and there is no time delay.\nI'll add cpu pad delay converted to length, but this length will be calucalted based on the speed of light in an internal layer, because all routing is in inteernal layers and routing on top laer is exactly the same length.\nonly ckt/ckc the lenght will be based on top layer"
+	(text_box "DELAY TUNING METHOD REMARK.\nkicad only works with length and there is no time delay.\nI'll add cpu pad delay converted to length, but this length will be calucalted based on the speed of light in an internal layer, because all routing is in inteernal layers and routing on top laer is exactly the same length.\nonly ckt/ckc the lenght will be based on top layer"
 		(exclude_from_sim no)
 		(at 59.182 25.4 0)
 		(size 59.182 12.7)

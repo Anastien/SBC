@@ -97,7 +97,7 @@
 #HDMI
 (rule "HDMI SKEW"
 
-	(constraint length (min 13.85mm)(opt 13.9mm)(max 13.95mm))
+	(constraint length (min 14.85mm)(opt 14.9mm)(max 14.95mm))
 	(condition "A.hasNetclass('HDMI_HS') && A.existsOnLayer('T')")
 )
 
@@ -121,7 +121,7 @@
 #NAND
 (rule "NAND SKEW"
 	(condition "A.hasNetclass('SD1')")
-	(constraint length (max 28.8mm)(opt 28.78mm)(min 28.7mm))
+	(constraint length (max 28.8mm)(opt 28.75mm)(min 28.7mm))
 )
 #SD2
 (rule "SD2 SKEW"
@@ -148,16 +148,19 @@
 
 
 (rule "clka&B LENGTH"
-	(constraint length (max  24.42mm) (opt 24.4mm)(min 24.37mm)  )
+	(constraint length (max  35.85mm) (opt 35.8mm)(min 35.75mm)  )
 	(condition "A.hasNetclass('DRAM_CKA') || A.hasNetclass('DRAM_CKB')")
 )
 
-(rule "BYTE_x LENGTH"
-	(constraint length (max 28.9mm) (opt 28.85mm) (min 28.8mm)  )
-	(condition "A.hasNetclass('BYTE0') || A.hasNetclass('BYTE1') || A.hasNetclass('BYTE2') ||A.hasNetclass('BYTE3')")
+(rule "BYTE_0,2 LENGTH"
+	(constraint length (max 29.44mm) (opt 29.39mm) (min 29.34mm)  )
+	(condition "A.hasNetclass('BYTE0') || A.hasNetclass('BYTE2')")
 )
 
-
+(rule "BYTE_1,3 LENGTH"
+	(constraint length (max 29.97mm) (opt 29.93mm) (min 29.87mm)  )
+	(condition " A.hasNetclass('BYTE1')  ||A.hasNetclass('BYTE3')")
+)
 
 
 (rule "D90 SKEW"

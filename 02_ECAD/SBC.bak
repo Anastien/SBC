@@ -7,7 +7,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "J?"
-			(at 0.762 1.016 0)
+			(at 1.016 1.016 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15,7 +15,7 @@
 			)
 		)
 		(property "Value" "3-1827253-6"
-			(at 6.858 -283.21 0)
+			(at 6.858 -282.956 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23,7 +23,7 @@
 			)
 		)
 		(property "Footprint" "SBC:CONN_3-1827253-6"
-			(at 26.67 -284.48 0)
+			(at 26.162 -282.956 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -66,7 +66,7 @@
 			(pin passive line
 				(at -2.54 -2.54 0)
 				(length 2.54)
-				(name "A1"
+				(name "A1(GNDFIXED1)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -156,7 +156,7 @@
 			(pin passive line
 				(at -2.54 -15.24 0)
 				(length 2.54)
-				(name "A6(GNDFIXED1)"
+				(name "A6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -246,7 +246,7 @@
 			(pin passive line
 				(at -2.54 -27.94 0)
 				(length 2.54)
-				(name "A11"
+				(name "A11(GNDFIXED2)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -336,7 +336,7 @@
 			(pin passive line
 				(at -2.54 -40.64 0)
 				(length 2.54)
-				(name "A16(GNDFIXED3)"
+				(name "A16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -426,7 +426,7 @@
 			(pin passive line
 				(at -2.54 -53.34 0)
 				(length 2.54)
-				(name "A21"
+				(name "A21(GNDFIXED3)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -516,7 +516,7 @@
 			(pin passive line
 				(at -2.54 -66.04 0)
 				(length 2.54)
-				(name "A26(GNDFIXED5)"
+				(name "A26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -606,7 +606,7 @@
 			(pin passive line
 				(at -2.54 -78.74 0)
 				(length 2.54)
-				(name "A31"
+				(name "A31(GNDFIXED4)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -696,7 +696,7 @@
 			(pin passive line
 				(at -2.54 -91.44 0)
 				(length 2.54)
-				(name "A36(GNDFIXED7)"
+				(name "A36"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -786,7 +786,7 @@
 			(pin passive line
 				(at -2.54 -104.14 0)
 				(length 2.54)
-				(name "A41"
+				(name "A41(GNDFIXED5)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -876,7 +876,7 @@
 			(pin passive line
 				(at -2.54 -116.84 0)
 				(length 2.54)
-				(name "A46(GNDFIXED9)"
+				(name "A46"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -966,7 +966,7 @@
 			(pin passive line
 				(at -2.54 -129.54 0)
 				(length 2.54)
-				(name "A51"
+				(name "A51(GNDFIXED6)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1038,7 +1038,7 @@
 			(pin passive line
 				(at -2.54 -139.7 0)
 				(length 2.54)
-				(name "A55(GNDFIXED11)"
+				(name "A55"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1128,7 +1128,7 @@
 			(pin passive line
 				(at -2.54 -152.4 0)
 				(length 2.54)
-				(name "A60"
+				(name "A60(GNDFIXED7)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1218,7 +1218,7 @@
 			(pin passive line
 				(at -2.54 -165.1 0)
 				(length 2.54)
-				(name "A65(GNDFIXED13)"
+				(name "A65"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1308,7 +1308,7 @@
 			(pin passive line
 				(at -2.54 -177.8 0)
 				(length 2.54)
-				(name "A70"
+				(name "A70(GNDFIXED8)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1398,7 +1398,7 @@
 			(pin passive line
 				(at -2.54 -190.5 0)
 				(length 2.54)
-				(name "A75(GNDFIXED15)"
+				(name "A75"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1488,7 +1488,7 @@
 			(pin passive line
 				(at -2.54 -203.2 0)
 				(length 2.54)
-				(name "A80"
+				(name "A80(GNDFIXED9)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1578,7 +1578,7 @@
 			(pin passive line
 				(at -2.54 -215.9 0)
 				(length 2.54)
-				(name "A85(GNDFIXED17)"
+				(name "A85"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1668,7 +1668,7 @@
 			(pin passive line
 				(at -2.54 -228.6 0)
 				(length 2.54)
-				(name "A90"
+				(name "A90(GNDFIXED10)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1758,7 +1758,7 @@
 			(pin passive line
 				(at -2.54 -241.3 0)
 				(length 2.54)
-				(name "A95(GNDFIXED19)"
+				(name "A95"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1848,7 +1848,7 @@
 			(pin passive line
 				(at -2.54 -254 0)
 				(length 2.54)
-				(name "A100"
+				(name "A100(GNDFIXED11)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1938,7 +1938,7 @@
 			(pin passive line
 				(at -2.54 -266.7 0)
 				(length 2.54)
-				(name "A105(GNDFIXED21)"
+				(name "A105"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2028,7 +2028,7 @@
 			(pin passive line
 				(at -2.54 -279.4 0)
 				(length 2.54)
-				(name "A110"
+				(name "A110(GNDFIXED12)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2046,7 +2046,7 @@
 			(pin passive line
 				(at 40.64 -2.54 180)
 				(length 2.54)
-				(name "B1"
+				(name "B1(GNDFIXED13)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2136,7 +2136,7 @@
 			(pin passive line
 				(at 40.64 -15.24 180)
 				(length 2.54)
-				(name "B6(GNDFIXED2)"
+				(name "B6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2226,7 +2226,7 @@
 			(pin passive line
 				(at 40.64 -27.94 180)
 				(length 2.54)
-				(name "B11"
+				(name "B11(GNDFIXED14)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2316,7 +2316,7 @@
 			(pin passive line
 				(at 40.64 -40.64 180)
 				(length 2.54)
-				(name "B16(GNDFIXED4)"
+				(name "B16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2406,7 +2406,7 @@
 			(pin passive line
 				(at 40.64 -53.34 180)
 				(length 2.54)
-				(name "B21"
+				(name "B21(GNDFIXED15)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2496,7 +2496,7 @@
 			(pin passive line
 				(at 40.64 -66.04 180)
 				(length 2.54)
-				(name "B26(GNDFIXED6)"
+				(name "B26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2586,7 +2586,7 @@
 			(pin passive line
 				(at 40.64 -78.74 180)
 				(length 2.54)
-				(name "B31"
+				(name "B31(GNDFIXED16)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2676,7 +2676,7 @@
 			(pin passive line
 				(at 40.64 -91.44 180)
 				(length 2.54)
-				(name "B36(GNDFIXED8)"
+				(name "B36"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2766,7 +2766,7 @@
 			(pin passive line
 				(at 40.64 -104.14 180)
 				(length 2.54)
-				(name "B41"
+				(name "B41(GNDFIXED17)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2856,7 +2856,7 @@
 			(pin passive line
 				(at 40.64 -116.84 180)
 				(length 2.54)
-				(name "B46(GNDFIXED10)"
+				(name "B46"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2946,7 +2946,7 @@
 			(pin passive line
 				(at 40.64 -129.54 180)
 				(length 2.54)
-				(name "B51"
+				(name "B51(GNDFIXED18)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3018,7 +3018,7 @@
 			(pin passive line
 				(at 40.64 -139.7 180)
 				(length 2.54)
-				(name "B55(GNDFIXED12)"
+				(name "B55"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3108,7 +3108,7 @@
 			(pin passive line
 				(at 40.64 -152.4 180)
 				(length 2.54)
-				(name "B60"
+				(name "B60(GNDFIXED19)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3198,7 +3198,7 @@
 			(pin passive line
 				(at 40.64 -165.1 180)
 				(length 2.54)
-				(name "B65(GNDFIXED14)"
+				(name "B65"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3288,7 +3288,7 @@
 			(pin passive line
 				(at 40.64 -177.8 180)
 				(length 2.54)
-				(name "B70"
+				(name "B70(GNDFIXED20)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3378,7 +3378,7 @@
 			(pin passive line
 				(at 40.64 -190.5 180)
 				(length 2.54)
-				(name "B75(GNDFIXED16)"
+				(name "B75"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3468,7 +3468,7 @@
 			(pin passive line
 				(at 40.64 -203.2 180)
 				(length 2.54)
-				(name "B80"
+				(name "B80(GNDFIXED21)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3558,7 +3558,7 @@
 			(pin passive line
 				(at 40.64 -215.9 180)
 				(length 2.54)
-				(name "B85(GNDFIXED18)"
+				(name "B85"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3648,7 +3648,7 @@
 			(pin passive line
 				(at 40.64 -228.6 180)
 				(length 2.54)
-				(name "B90"
+				(name "B90(GNDFIXED22)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3738,7 +3738,7 @@
 			(pin passive line
 				(at 40.64 -241.3 180)
 				(length 2.54)
-				(name "B95(GNDFIXED20)"
+				(name "B95"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3828,7 +3828,7 @@
 			(pin passive line
 				(at 40.64 -254 180)
 				(length 2.54)
-				(name "B100"
+				(name "B100(GNDFIXED23)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3918,7 +3918,7 @@
 			(pin passive line
 				(at 40.64 -266.7 180)
 				(length 2.54)
-				(name "B105(GNDFIXED21)"
+				(name "B105"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4008,7 +4008,7 @@
 			(pin passive line
 				(at 40.64 -279.4 180)
 				(length 2.54)
-				(name "B110"
+				(name "B110(GNDFIXED24)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -30332,24 +30332,6 @@
 			)
 		)
 		(symbol "PTN36043ABX_1_1"
-			(pin input line
-				(at -5.08 -2.54 0)
-				(length 2.54)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 -2.54 0)
 				(length 2.54)

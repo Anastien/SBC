@@ -81,47 +81,31 @@
           ""
         ],
         [
-          "holes_co_located|137820000|130519000|2581613a-39a5-4dcf-bcf5-febb65bb30c1|f043832e-3c02-40ed-84af-e48fed94d3d9",
+          "length_out_of_range|113850000|74678500|ee813466-ff0f-43d4-a02a-fcf8f5b331d1|79c3286a-a0a7-4b24-98c7-958337ecc7ef",
           ""
         ],
         [
-          "holes_co_located|137820000|83519000|e251f972-efc2-4945-b034-f0e0a8dae2db|e7b70b11-e2b1-477e-bcd8-c2444ca0036c",
+          "length_out_of_range|114250000|74678500|d56ff67b-b5a5-4d54-86ae-87f1a05da44e|1ed9e576-650a-4ab2-8ac2-22528e2bddc8",
           ""
         ],
         [
-          "holes_co_located|61820000|130519000|c7495ca0-f543-48e8-9eae-069fd5c15b73|fa46167e-a96f-4fc9-8cff-66ea5c938775",
+          "length_out_of_range|117590000|81088500|9da1b210-dca7-4d94-bc95-dbfa37a7b02d|630d13a7-46d5-4135-9af5-9c102b730308",
           ""
         ],
         [
-          "holes_co_located|61820000|83519000|963087e2-ea43-4eb2-9986-756bcf171782|a5dbcd34-a7ab-4e3d-b151-1607ece5b19a",
-          ""
-        ],
-        [
-          "items_not_allowed|141820000|119084000|64c593fb-1586-43c4-8a95-fcbae55233bd|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "length_out_of_range|100270000|125819000|8012d694-3fd7-44e4-afb0-19c374b99b03|b94af971-6682-415f-9399-4c264f452bfc",
-          ""
-        ],
-        [
-          "length_out_of_range|100770000|125819000|9b3a785b-31b7-4d5e-b544-836ac0750939|630d13a7-46d5-4135-9af5-9c102b730308",
-          ""
-        ],
-        [
-          "length_out_of_range|106770000|125819000|a671d146-9e4c-4987-bde8-7371eadfbe8c|569fb42a-4205-42e8-ac74-fdf007bebda4",
-          ""
-        ],
-        [
-          "length_out_of_range|107270000|125819000|785eb71c-3677-43be-96de-0f8b4cfdee7e|79c3286a-a0a7-4b24-98c7-958337ecc7ef",
-          ""
-        ],
-        [
-          "length_out_of_range|117270000|125819000|7a268d32-6ad3-44af-8bbb-7c0fc80efe85|b136de8d-2b4b-4ff2-9e62-0fa87d6c8b15",
+          "length_out_of_range|118190000|74658500|260cdc6d-b712-41dd-8500-ab0ff289dce7|cec44f08-1290-4483-9af1-c8974885011a",
           ""
         ],
         [
           "length_out_of_range|121770000|125819000|8d23d793-9f6f-4509-8037-b608c511c5bf|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "length_out_of_range|125402499|106788500|a484e196-5977-450d-a141-86a227acc656|54eac43b-97de-4025-ba9a-a4a5a91bb59a",
+          ""
+        ],
+        [
+          "via_dangling|111430000|147820000|a2d64791-cda4-47ff-9aa2-608f2a93407e|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -531,6 +515,7 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
